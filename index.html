@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Complex Systems Intelligence · AbonyiLab – University of Pannonia</title>
-<meta name="description" content="Open textbooks, research software (including the fuzzyclust Python toolbox) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
+<meta name="description" content="Open textbooks, research software (including the fuzzyclust and nocad Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
 <meta name="theme-color" content="#285780">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -251,7 +251,7 @@ footer .fine a{color:#DCE7F2}
   <img class="crest" src="assets/logo/pe-crest-white.svg" alt="" aria-hidden="true">
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
-    <a class="news" href="#modellalapu-donteshozas"><b>New</b> Modellalapú döntéshozatal – an open textbook on model-based decision making, with 28 interactive decision workshops <span class="arr" aria-hidden="true">→</span></a>
+    <a class="news" href="#nocad"><b>New</b> nocad – controllability and observability analysis of networked systems in Python, with an open book <span class="arr" aria-hidden="true">→</span></a>
     <div class="kicker">Helping complex socio-technical systems learn</div>
     <h1 id="hero-title">Complex Systems Intelligence</h1>
     <p class="lead">Open textbooks, interactive learning tools, research software and data from the HUN-REN–PE Complex Systems Monitoring Research Group at the University of Pannonia.</p>
@@ -439,11 +439,30 @@ footer .fine a{color:#DCE7F2}
         </div>
       </div>
     </article>
+    <article class="book wide" id="nocad">
+      <a class="cover" href="https://complexsystemsintelligence.github.io/nocad/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/nocad.webp" type="image/webp"><img src="assets/covers/nocad.jpg" alt="" width="220" height="311"></picture></a>
+      <div class="body">
+        <div class="tag">Python toolbox · Open book</div>
+        <h3>nocad</h3>
+        <p class="en">Network-Based Controllability and Observability Analysis in Python</p>
+        <p class="desc">Structural controllability and observability of networked dynamical systems, built on NetworkX: maximum-matching design of driver and sensor nodes, node roles and robustness, connection types, measures based on relative degree, and placement of additional inputs and outputs. Visualisations show why a configuration works – strongly connected component hierarchies, control cacti, structure matrices and depth maps – and networks move in and out of GraphML, GEXF, Cytoscape, DOT, Excel and MATLAB files with their node roles attached. It succeeds the group's NOCAD toolbox for MATLAB; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <p class="pip"><code>pip install nocad</code></p>
+        <ul class="meta"><li>Version 1.0</li><li>12 file formats</li><li>29 gallery examples</li><li>136-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
+        <div class="links">
+          <a class="main" href="https://complexsystemsintelligence.github.io/nocad/">Documentation</a>
+          <a href="https://complexsystemsintelligence.github.io/nocad/book/">Book online</a>
+          <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.pdf">Book (PDF)</a>
+          <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.epub">Book (EPUB)</a>
+          <a href="https://complexsystemsintelligence.github.io/nocad/auto_examples/index.html">Examples</a>
+          <a href="https://pypi.org/project/nocad/">PyPI</a>
+          <a href="https://github.com/ComplexSystemsIntelligence/nocad">Source</a>
+        </div>
+      </div>
+    </article>
     <div class="sw">
       <article>
         <h3>Research code</h3>
         <ul>
-          <li><a href="https://github.com/abonyilab/NOCAD">NOCAD</a> <span>– network-based observability and controllability analysis of dynamical systems</span></li>
           <li><a href="https://github.com/abonyilab/HAT-VIS_MATLAB">HAT-VIS</a> <span>– hypergraph visualisation toolbox</span></li>
           <li><a href="https://github.com/abonyilab/Operator-4.0-Laboratory">Operator 4.0 Laboratory</a> <span>– data and scripts from laboratory demonstrations</span></li>
           <li>ObServML <span>– deployable Python application for compact, modular systems monitoring (</span><a href="https://doi.org/10.1016/j.softx.2026.102596">SoftwareX, 2026</a><span>)</span></li>
@@ -471,7 +490,7 @@ footer .fine a{color:#DCE7F2}
         <ul>
           <li><a href="https://www.abonyilab.com/about-us/software-and-data">Full list of programs and data</a> <span>on the group website</span></li>
           <li><a href="https://github.com/abonyilab">github.com/abonyilab</a> <span>– research repositories</span></li>
-          <li><a href="https://github.com/ComplexSystemsIntelligence">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks and of fuzzyclust</span></li>
+          <li><a href="https://github.com/ComplexSystemsIntelligence">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks, fuzzyclust and nocad</span></li>
           <li><a href="https://scholar.google.com/citations?user=u1uw8A8AAAAJ">Google Scholar</a> <span>– publications</span></li>
         </ul>
       </article>
@@ -486,6 +505,7 @@ footer .fine a{color:#DCE7F2}
       <h2 id="mono-title">Books by the group</h2>
     </div>
     <ul class="mono">
+      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/nocad/book/">Network-Based Controllability and Observability Analysis in Python: The nocad Toolbox</a><span class="au">J. Abonyi, D. Leitold, Á. Vathy-Fogarassy · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/nocad/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/fuzzyclust/book/">Fuzzy Clustering and Data Analysis in Python: The fuzzyclust Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2024</span><div><a href="https://doi.org/10.1007/978-3-031-47444-6">Ontology-Based Development of Industry 4.0 and 5.0 Solutions for Smart Manufacturing and Production</a><span class="au">J. Abonyi, L. Nagy, T. Ruppert · Springer</span></div></li>
       <li><span class="y">2020</span><div><a href="https://doi.org/10.1007/978-3-030-53103-4">Are Regions Prepared for Industry 4.0? The Industry 4.0+ Indicator System for Assessment</a><span class="au">J. Abonyi, T. Czvetkó, G. M. Honti · Springer</span></div></li>
@@ -539,7 +559,7 @@ footer .fine a{color:#DCE7F2}
     </div>
     <div class="fine">
       The research group is supported by the Hungarian Research Network (HUN-REN) and the National Research, Development and Innovation Office (NKFIH), project OTKA 143482.
-      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust book under CC BY 4.0, and all code under the MIT licence; see each repository for details.
+      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust and nocad books under CC BY 4.0, and all code under the MIT licence; see each repository for details.
       The name, crest and logo of the University of Pannonia are elements of the university's visual identity and are not covered by these licences.
       Fonts: Raleway and IBM Plex (SIL Open Font License 1.1).
     </div>
