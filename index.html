@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Complex Systems Intelligence · AbonyiLab – University of Pannonia</title>
-<meta name="description" content="Open textbooks, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz and visibgraph Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
+<meta name="description" content="Open textbooks, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph and eqdisco Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
 <meta name="theme-color" content="#285780">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -251,7 +251,7 @@ footer .fine a{color:#DCE7F2}
   <img class="crest" src="assets/logo/pe-crest-white.svg" alt="" aria-hidden="true">
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
-    <a class="news" href="#visibgraph"><b>New</b> visibgraph – visibility graphs of time series in Python, with an open book <span class="arr" aria-hidden="true">→</span></a>
+    <a class="news" href="#eqdisco"><b>New</b> eqdisco – discovering equations from data in Python, with an open book <span class="arr" aria-hidden="true">→</span></a>
     <div class="kicker">Helping complex socio-technical systems learn</div>
     <h1 id="hero-title">Complex Systems Intelligence</h1>
     <p class="lead">Open textbooks, interactive learning tools, research software and data from the HUN-REN–PE Complex Systems Monitoring Research Group at the University of Pannonia.</p>
@@ -545,6 +545,27 @@ footer .fine a{color:#DCE7F2}
         </div>
       </div>
     </article>
+    <article class="book wide" id="eqdisco">
+      <a class="cover" href="https://complexsystemsintelligence.github.io/eqdisco/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/eqdisco.webp" type="image/webp"><img src="assets/covers/eqdisco.jpg" alt="" width="220" height="311"></picture></a>
+      <div class="body">
+        <div class="tag">Python toolbox · Open book</div>
+        <h3>eqdisco</h3>
+        <p class="en">Discovering Equations from Data with Python</p>
+        <p class="desc">Symbolic regression and genetic programming for finding equations that explain data. The toolbox is the Python successor of the group's GP-OLS method (<em>Industrial &amp; Engineering Chemistry Research</em>, 2005), in which genetic programming proposes linear-in-parameters models and orthogonal least squares prunes their terms. Around it stand the main families of equation discovery – tree-based genetic programming with multi-objective selection and constant optimisation, multi-gene GP, sparse regression with SINDy and FFX, exhaustive and Bayesian search, grammar-guided and language-model-guided search – together with NARX and differential-equation identification, critical-equation classifiers and goal-oriented projections. Physical units and shape constraints bring in domain knowledge; simplification, validation, uncertainty and sensitivity analysis explain the results; export to C, MATLAB, Julia, Excel and PMML, a model registry and drift monitoring carry them into practice. Every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <p class="pip"><code>pip install eqdisco</code></p>
+        <ul class="meta"><li>Version 1.0</li><li>16 estimators</li><li>41 gallery examples</li><li>152-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
+        <div class="links">
+          <a class="main" href="https://complexsystemsintelligence.github.io/eqdisco/">Documentation</a>
+          <a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Book online</a>
+          <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.pdf">Book (PDF)</a>
+          <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.epub">Book (EPUB)</a>
+          <a href="https://complexsystemsintelligence.github.io/eqdisco/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
+          <a href="https://pypi.org/project/eqdisco/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://github.com/ComplexSystemsIntelligence/eqdisco" target="_blank" rel="noopener">Source</a>
+          <a href="https://doi.org/10.5281/zenodo.24646547" target="_blank" rel="noopener">DOI</a>
+        </div>
+      </div>
+    </article>
     <div class="sw">
       <article>
         <h3>Research code</h3>
@@ -558,7 +579,7 @@ footer .fine a{color:#DCE7F2}
         <h3>Toolboxes</h3>
         <ul>
           <li><a href="https://www.abonyilab.com/fclusttoolbox" target="_blank" rel="noopener">Fuzzy Clustering and Data Analysis Toolbox</a> <span>– MATLAB (2005); its Python successor is </span><a href="#fuzzyclust">fuzzyclust</a></li>
-          <li><a href="https://www.abonyilab.com/gp_index" target="_blank" rel="noopener">GP-OLS</a> <span>– genetic programming for nonlinear input–output models</span></li>
+          <li><a href="https://www.abonyilab.com/gp_index" target="_blank" rel="noopener">GP-OLS</a> <span>– genetic programming for nonlinear input–output models; its Python successor is </span><a href="#eqdisco">eqdisco</a></li>
           <li><a href="https://www.abonyilab.com/easy_iec" target="_blank" rel="noopener">EASY-IEC</a> <span>– interactive evolutionary computing</span></li>
           <li><a href="http://www.mathworks.com/matlabcentral/fileexchange/authors/18034" target="_blank" rel="noopener">MATLAB Central author page</a></li>
         </ul>
@@ -576,7 +597,7 @@ footer .fine a{color:#DCE7F2}
         <ul>
           <li><a href="https://www.abonyilab.com/about-us/software-and-data" target="_blank" rel="noopener">Full list of programs and data</a> <span>on the group website</span></li>
           <li><a href="https://github.com/abonyilab" target="_blank" rel="noopener">github.com/abonyilab</a> <span>– research repositories</span></li>
-          <li><a href="https://github.com/ComplexSystemsIntelligence" target="_blank" rel="noopener">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks, fuzzyclust, nocad, graphclust, hatvis, spmviz and visibgraph</span></li>
+          <li><a href="https://github.com/ComplexSystemsIntelligence" target="_blank" rel="noopener">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks, fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph and eqdisco</span></li>
           <li><a href="https://scholar.google.com/citations?user=u1uw8A8AAAAJ" target="_blank" rel="noopener">Google Scholar</a> <span>– publications</span></li>
         </ul>
       </article>
@@ -591,6 +612,7 @@ footer .fine a{color:#DCE7F2}
       <h2 id="mono-title">Books by the group</h2>
     </div>
     <ul class="mono">
+      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Discovering Equations from Data with Python: Symbolic Regression, Genetic Programming and the eqdisco Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Visibility Graphs of Time Series in Python: The visibgraph Toolbox</a><span class="au">J. Abonyi, M. Ferenczi, A. Kummer · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/spmviz/book/">Mining and Visualizing Frequent Sequences in Python: The spmviz Toolbox</a><span class="au">J. Abonyi, L. Bántay · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/spmviz/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/hatvis/book/">Hypergraph Analysis and Visualization in Python: The hatvis Toolbox</a><span class="au">J. Abonyi, T. Czvetkó, A. Ficsor · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/hatvis/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.epub">EPUB</a></span></div></li>
@@ -649,7 +671,7 @@ footer .fine a{color:#DCE7F2}
     </div>
     <div class="fine">
       The research group is supported by the Hungarian Research Network (HUN-REN) and the National Research, Development and Innovation Office (NKFIH), project OTKA 143482.
-      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust, nocad, graphclust, hatvis, spmviz and visibgraph books under CC BY 4.0, and all code under the MIT licence; see each repository for details.
+      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph and eqdisco books under CC BY 4.0, and all code under the MIT licence; see each repository for details.
       The name, crest and logo of the University of Pannonia are elements of the university's visual identity and are not covered by these licences.
       Fonts: Raleway and IBM Plex (SIL Open Font License 1.1).
     </div>
