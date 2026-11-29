@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Complex Systems Intelligence · AbonyiLab – University of Pannonia</title>
-<meta name="description" content="Open textbooks, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph and eqdisco Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
+<meta name="description" content="Open textbooks, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco and mvtsa Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
 <meta name="theme-color" content="#285780">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -251,7 +251,7 @@ footer .fine a{color:#DCE7F2}
   <img class="crest" src="assets/logo/pe-crest-white.svg" alt="" aria-hidden="true">
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
-    <a class="news" href="#eqdisco"><b>New</b> eqdisco – discovering equations from data in Python, with an open book <span class="arr" aria-hidden="true">→</span></a>
+    <a class="news" href="#mvtsa"><b>New</b> mvtsa – segmentation, warping and clustering of multivariate time series in Python, with an open book <span class="arr" aria-hidden="true">→</span></a>
     <div class="kicker">Helping complex socio-technical systems learn</div>
     <h1 id="hero-title">Complex Systems Intelligence</h1>
     <p class="lead">Open textbooks, interactive learning tools, research software and data from the HUN-REN–PE Complex Systems Monitoring Research Group at the University of Pannonia.</p>
@@ -566,6 +566,27 @@ footer .fine a{color:#DCE7F2}
         </div>
       </div>
     </article>
+    <article class="book wide" id="mvtsa">
+      <a class="cover" href="https://complexsystemsintelligence.github.io/mvtsa/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/mvtsa.webp" type="image/webp"><img src="assets/covers/mvtsa.jpg" alt="" width="220" height="311"></picture></a>
+      <div class="body">
+        <div class="tag">Python toolbox · Open book</div>
+        <h3>mvtsa</h3>
+        <p class="en">Segmentation, Warping and Clustering of Multivariate Time Series in Python</p>
+        <p class="desc">Process data rarely come as isolated points: they are long multivariate records whose operating regimes, correlation structures and dynamics change over time. The toolbox cuts such records into homogeneous segments – with the group's PCA, dynamic PCA, recursive PCA, Fisher-information and fuzzy Gath–Geva methods next to cost-based search (bottom-up merge trees, optimal partitioning, PELT), Bayesian online, hidden Markov, self-supervised and consensus segmenters – and compares series with elastic measures: the dynamic time warping family, correlation-based and segment-level warping with dynamic PCA (Bankó &amp; Abonyi, <em>Expert Systems with Applications</em>, 2012), PLA-based distances, soft-DTW, edit distances and episode alignment. Clustering, representations, evaluation and validation, visualization and MLOps tools (pipelines, registry, drift monitoring, model cards) complete it; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <p class="pip"><code>pip install mvtsa</code></p>
+        <ul class="meta"><li>Version 1.0.1</li><li>8 subpackages</li><li>48 gallery examples</li><li>156-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
+        <div class="links">
+          <a class="main" href="https://complexsystemsintelligence.github.io/mvtsa/">Documentation</a>
+          <a href="https://complexsystemsintelligence.github.io/mvtsa/book/">Book online</a>
+          <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.pdf">Book (PDF)</a>
+          <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.epub">Book (EPUB)</a>
+          <a href="https://complexsystemsintelligence.github.io/mvtsa/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
+          <a href="https://pypi.org/project/mvtsa/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://github.com/ComplexSystemsIntelligence/mvtsa" target="_blank" rel="noopener">Source</a>
+          <a href="https://doi.org/10.5281/zenodo.24646850" target="_blank" rel="noopener">DOI</a>
+        </div>
+      </div>
+    </article>
     <div class="sw">
       <article>
         <h3>Research code</h3>
@@ -597,7 +618,7 @@ footer .fine a{color:#DCE7F2}
         <ul>
           <li><a href="https://www.abonyilab.com/about-us/software-and-data" target="_blank" rel="noopener">Full list of programs and data</a> <span>on the group website</span></li>
           <li><a href="https://github.com/abonyilab" target="_blank" rel="noopener">github.com/abonyilab</a> <span>– research repositories</span></li>
-          <li><a href="https://github.com/ComplexSystemsIntelligence" target="_blank" rel="noopener">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks, fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph and eqdisco</span></li>
+          <li><a href="https://github.com/ComplexSystemsIntelligence" target="_blank" rel="noopener">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks, fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco and mvtsa</span></li>
           <li><a href="https://scholar.google.com/citations?user=u1uw8A8AAAAJ" target="_blank" rel="noopener">Google Scholar</a> <span>– publications</span></li>
         </ul>
       </article>
@@ -612,6 +633,7 @@ footer .fine a{color:#DCE7F2}
       <h2 id="mono-title">Books by the group</h2>
     </div>
     <ul class="mono">
+      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/mvtsa/book/">Segmentation, Warping and Clustering of Multivariate Time Series in Python: The mvtsa Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/mvtsa/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Discovering Equations from Data with Python: Symbolic Regression, Genetic Programming and the eqdisco Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Visibility Graphs of Time Series in Python: The visibgraph Toolbox</a><span class="au">J. Abonyi, M. Ferenczi, A. Kummer · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/spmviz/book/">Mining and Visualizing Frequent Sequences in Python: The spmviz Toolbox</a><span class="au">J. Abonyi, L. Bántay · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/spmviz/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.epub">EPUB</a></span></div></li>
@@ -671,7 +693,7 @@ footer .fine a{color:#DCE7F2}
     </div>
     <div class="fine">
       The research group is supported by the Hungarian Research Network (HUN-REN) and the National Research, Development and Innovation Office (NKFIH), project OTKA 143482.
-      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph and eqdisco books under CC BY 4.0, and all code under the MIT licence; see each repository for details.
+      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco and mvtsa books under CC BY 4.0, and all code under the MIT licence; see each repository for details.
       The name, crest and logo of the University of Pannonia are elements of the university's visual identity and are not covered by these licences.
       Fonts: Raleway and IBM Plex (SIL Open Font License 1.1).
     </div>
