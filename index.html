@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Complex Systems Intelligence · AbonyiLab – University of Pannonia</title>
-<meta name="description" content="Open textbooks, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, gkgnet, easyiec and srdkit Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
+<meta name="description" content="Open textbooks, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, gkgnet, easyiec, srdkit and survml Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
 <meta name="theme-color" content="#285780">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -251,7 +251,7 @@ footer .fine a{color:#DCE7F2}
   <img class="crest" src="assets/logo/pe-crest-white.svg" alt="" aria-hidden="true">
   <canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
-    <a class="news" href="#srdkit"><b>New</b> srdkit – sum of ranking differences in Python: fair, statistically validated comparison of methods and alternatives, with an open book <span class="arr" aria-hidden="true">→</span></a>
+    <a class="news" href="#survml"><b>New</b> survml – integrated survival analysis and machine learning in Python: who fails, why, along which pathway and how fast, with an open book <span class="arr" aria-hidden="true">→</span></a>
     <div class="kicker">Helping complex socio-technical systems learn</div>
     <h1 id="hero-title">Complex Systems Intelligence</h1>
     <p class="lead">Open textbooks, interactive learning tools, research software and data from the HUN-REN–PE Complex Systems Monitoring Research Group at the University of Pannonia.</p>
@@ -655,6 +655,26 @@ footer .fine a{color:#DCE7F2}
         </div>
       </div>
     </article>
+    <article class="book wide" id="survml">
+      <a class="cover" href="https://complexsystemsintelligence.github.io/survml/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/survml.webp" type="image/webp"><img src="assets/covers/survml.jpg" alt="" width="220" height="311"></picture></a>
+      <div class="body">
+        <div class="tag">Python toolbox · Open book</div>
+        <h3>survml</h3>
+        <p class="en">Integrated Survival Analysis and Machine Learning in Python</p>
+        <p class="desc">Survival analysis says how long it takes until an event – a failure, a dropout, a relapse, the end of a machine setup; integrated with machine learning it also says which groups behave differently, which combinations of earlier events trigger the outcome, which pathway leads where and how fast, and what makes a process step long. The package implements the integrated algorithms of the doctoral thesis of Róbert Csalódi: mixtures of local Weibull models with Gaussian and categorical operating regions, fitted by EM with censoring and read as Takagi–Sugeno fuzzy rules; frequent itemsets of triggering events linked to competing outcomes through cumulative incidence functions; frequent sequences and sequential rules with time-dependent confidences, now with a censoring-aware Aalen–Johansen estimator; and Cox-based root causes of long durations. Recent methods without a Python implementation complete it – Fine–Gray regression, pseudo-observations, restricted mean survival time, mixture cure models, survival stacking and conformal lower prediction bounds – all demonstrated on public clinical, educational and industrial data.</p>
+        <p class="pip"><code>pip install survml</code></p>
+        <ul class="meta"><li>Version 1.0</li><li>R. Csalódi, J. Abonyi</li><li>14 gallery examples</li><li>92-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
+        <div class="links">
+          <a class="main" href="https://complexsystemsintelligence.github.io/survml/">Documentation</a>
+          <a href="https://complexsystemsintelligence.github.io/survml/book/">Book online</a>
+          <a href="https://complexsystemsintelligence.github.io/survml/survml-book.pdf">Book (PDF)</a>
+          <a href="https://complexsystemsintelligence.github.io/survml/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
+          <a href="https://pypi.org/project/survml/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://github.com/ComplexSystemsIntelligence/survml" target="_blank" rel="noopener">Source</a>
+          <a href="https://doi.org/10.5281/zenodo.24851665" target="_blank" rel="noopener">DOI</a>
+        </div>
+      </div>
+    </article>
     <div class="sw">
       <article>
         <h3>Research code</h3>
@@ -686,7 +706,7 @@ footer .fine a{color:#DCE7F2}
         <ul>
           <li><a href="https://www.abonyilab.com/about-us/software-and-data" target="_blank" rel="noopener">Full list of programs and data</a> <span>on the group website</span></li>
           <li><a href="https://github.com/abonyilab" target="_blank" rel="noopener">github.com/abonyilab</a> <span>– research repositories</span></li>
-          <li><a href="https://github.com/ComplexSystemsIntelligence" target="_blank" rel="noopener">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks, fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, gkgnet, easyiec and srdkit</span></li>
+          <li><a href="https://github.com/ComplexSystemsIntelligence" target="_blank" rel="noopener">github.com/ComplexSystemsIntelligence</a> <span>– sources of the open textbooks, fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, gkgnet, easyiec, srdkit and survml</span></li>
           <li><a href="https://scholar.google.com/citations?user=u1uw8A8AAAAJ" target="_blank" rel="noopener">Google Scholar</a> <span>– publications</span></li>
         </ul>
       </article>
@@ -701,6 +721,7 @@ footer .fine a{color:#DCE7F2}
       <h2 id="mono-title">Books by the group</h2>
     </div>
     <ul class="mono">
+      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/survml/book/">Integrated Survival Analysis and Machine Learning in Python: The survml Toolbox</a><span class="au">R. Csalódi, J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/survml/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/survml/survml-book.pdf">PDF</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/srdkit/book/">Sum of Ranking Differences in Python: The srdkit Toolbox</a><span class="au">K. Héberger, Á. Ipkovich, J. Abonyi · HUN-REN Research Centre for Natural Sciences and University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/srdkit/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/easyiec/book/">Interactive Evolutionary Computation in Python: Human, Simulated and AI Evaluators. The easyiec Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/easyiec/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/gkgnet/book/">Networks of News Attention in Python: Monitoring the Sustainable Development Goals with the GDELT Global Knowledge Graph</a><span class="au">J. Abonyi, T. Czvetkó, A. Ficsor, G. Honti, V. Sebestyén · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/gkgnet/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.epub">EPUB</a></span></div></li>
@@ -764,7 +785,7 @@ footer .fine a{color:#DCE7F2}
     </div>
     <div class="fine">
       The research group is supported by the Hungarian Research Network (HUN-REN) and the National Research, Development and Innovation Office (NKFIH), project OTKA 143482.
-      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, gkgnet, easyiec and srdkit books under CC BY 4.0, and all code under the MIT licence; see each repository for details.
+      The textbooks are released under Creative Commons non-commercial licences, the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, gkgnet, easyiec, srdkit and survml books under CC BY 4.0, and all code under the MIT licence; see each repository for details.
       The name, crest and logo of the University of Pannonia are elements of the university's visual identity and are not covered by these licences.
       Fonts: Raleway and IBM Plex (SIL Open Font License 1.1).
     </div>
