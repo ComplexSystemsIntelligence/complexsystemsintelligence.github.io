@@ -136,7 +136,9 @@ section.alt{background:var(--wash)}
 .book.wide .body{padding:30px 34px}
 .book.wide h3{font-size:30px}
 .book .pip{margin:0 0 18px;font:600 15px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dark)}
-.book .pip code{display:inline-block;background:var(--wash);border:1px solid var(--line);border-radius:8px;padding:9px 13px}
+.book .pip code{display:inline-block;margin:0 6px 6px 0;background:var(--wash);border:1px solid var(--line);border-radius:8px;padding:9px 13px}
+.book .dl{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 18px}
+.book .dl img{height:20px;width:auto;display:block}
 .book .soon{font:700 13.5px/1 var(--head);color:var(--muted);padding:10px 13px;border-radius:8px;background:var(--wash);border:1.5px dashed var(--line)}
 .series{margin-top:46px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);background:#fff}
 .series div{padding:22px 24px;border-right:1px solid var(--line)}
@@ -449,7 +451,8 @@ footer .fine a{color:#DCE7F2}
         <h3>fuzzyclust</h3>
         <p class="en">Fuzzy Clustering and Data Analysis in Python</p>
         <p class="desc">A scikit-learn compatible toolbox for fuzzy clustering and the methods built on it: fuzzy c-means, Gustafson–Kessel and Gath–Geva clustering, cluster validity, fuzzy Sammon mapping, robust and kernel variants, graph-based clustering, Takagi–Sugeno model identification, time-series segmentation, and relational, incomplete, very large and image data. It succeeds the group's Fuzzy Clustering and Data Analysis Toolbox for MATLAB; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install fuzzyclust</code></p>
+        <p class="pip"><code>pip install fuzzyclust</code><code>conda install -c conda-forge fuzzyclust</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/fuzzyclust?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/fuzzyclust?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>19 sub-packages</li><li>61 gallery examples</li><li>384-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/fuzzyclust/">Documentation</a>
@@ -458,6 +461,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/fuzzyclust/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/fuzzyclust/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/fuzzyclust" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/fuzzyclust" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24543754" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -470,7 +474,8 @@ footer .fine a{color:#DCE7F2}
         <h3>nocad</h3>
         <p class="en">Network-Based Controllability and Observability Analysis in Python</p>
         <p class="desc">Structural controllability and observability of networked dynamical systems, built on NetworkX: maximum-matching design of driver and sensor nodes, node roles and robustness, connection types, measures based on relative degree, and placement of additional inputs and outputs. Visualisations show why a configuration works – strongly connected component hierarchies, control cacti, structure matrices and depth maps – and networks move in and out of GraphML, GEXF, Cytoscape, DOT, Excel and MATLAB files with their node roles attached. It succeeds the group's NOCAD toolbox for MATLAB; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install nocad</code></p>
+        <p class="pip"><code>pip install nocad</code><code>conda install -c conda-forge nocad</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/nocad?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/nocad?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0.1</li><li>12 file formats</li><li>29 gallery examples</li><li>136-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/nocad/">Documentation</a>
@@ -479,6 +484,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/nocad/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/nocad/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/nocad" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/nocad" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24646320" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -491,7 +497,8 @@ footer .fine a{color:#DCE7F2}
         <h3>graphclust</h3>
         <p class="en">Graph-Based Clustering and Data Visualization in Python</p>
         <p class="desc">A scikit-learn compatible toolbox that builds graphs from data and uses them for clustering and for low-dimensional maps: topology representing networks learned by neural gas and growing neural gas, minimum spanning trees and proximity graphs, Zahn's MST clustering and the hybrid MST–Gath–Geva algorithm, Jarvis–Patrick and fuzzy neighbourhood similarity clustering, and topology-preserving maps such as Isotop, curvilinear distance analysis and TRNMap. Methods published since 2013 – HDBSCAN*, density peaks, self-tuning spectral clustering, Louvain and Leiden communities, DBCV and iVAT, UMAP and diffusion maps, co-ranking quality curves – sit alongside them. It succeeds the MATLAB toolbox of the group's 2013 SpringerBrief; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install graphclust</code></p>
+        <p class="pip"><code>pip install graphclust</code><code>conda install -c conda-forge graphclust</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/graphclust?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/graphclust?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>32 estimators</li><li>29 gallery examples</li><li>110-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/graphclust/">Documentation</a>
@@ -500,6 +507,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/graphclust/graphclust-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/graphclust/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/graphclust/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/graphclust" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/graphclust" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24638874" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -512,7 +520,8 @@ footer .fine a{color:#DCE7F2}
         <h3>hatvis</h3>
         <p class="en">Hypergraph Analysis and Visualization in Python</p>
         <p class="desc">Analysis and visualisation of hypergraphs, the model of interactions that join more than two entities at once: weighted, fuzzy, directed and temporal hypergraphs, expansions, line graphs and Laplacians; seriated incidence matrices, set views, similarity-based, force-directed and membership-aware layouts with an interactive viewer; s-walk and eigenvector centralities, hyper-cores, hypergraph modularity and partitioning; frequent itemsets and validated hyperedges, h-motifs and null models; covering, acyclicity and hyperpath problems, quality function deployment, dynamics and learning. Hypergraphs move to and from HyperNetX, XGI and Hypergraphx through the Hypergraph Interchange Format. It succeeds the group's HAT-VIS and HyperGodot tools; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install hatvis</code></p>
+        <p class="pip"><code>pip install hatvis</code><code>conda install -c conda-forge hatvis</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/hatvis?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/hatvis?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>22 modules</li><li>39 gallery examples</li><li>188-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/hatvis/">Documentation</a>
@@ -521,6 +530,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/hatvis/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/hatvis/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/hatvis" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/hatvis" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24639206" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -533,7 +543,8 @@ footer .fine a{color:#DCE7F2}
         <h3>spmviz</h3>
         <p class="en">Mining and Visualizing Frequent Sequences in Python</p>
         <p class="desc">Sequential pattern mining and the visual analysis of event logs – clicks, alarms, operator actions, daily activities: PrefixSpan, SPAM, CM-SPAM, SPADE and GSP with gap, span and time constraints, closed and maximal patterns, rules and episodes, with adapters to SPMF and other miners. At its centre is the group's network-based visualisation of frequent sequences – the weighted extension network and the confidence- and transaction-based maps – surrounded by nearly forty further views: trees, sunbursts and LifeFlow, Sankey diagrams and higher-order networks, matrices, landscapes, lattices, index plots, dotted charts and sequence logos. Results move to pandas, NetworkX, Gephi and Cytoscape; every method is explained in the companion book and demonstrated by runnable examples on the click-stream and industrial alarm logs of the original paper and on standard benchmark databases.</p>
-        <p class="pip"><code>pip install spmviz</code></p>
+        <p class="pip"><code>pip install spmviz</code><code>conda install -c conda-forge spmviz</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/spmviz?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/spmviz?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0.1</li><li>5 mining algorithms</li><li>36 gallery examples</li><li>138-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/spmviz/">Documentation</a>
@@ -542,6 +553,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/spmviz/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/spmviz/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/spmviz" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/spmviz" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24646313" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -554,7 +566,8 @@ footer .fine a{color:#DCE7F2}
         <h3>visibgraph</h3>
         <p class="en">Visibility Graphs of Time Series in Python</p>
         <p class="desc">Time series as networks: every observation is a node, and two observations are linked when the straight line between them clears everything in between. The toolbox builds the whole visibility graph family – natural, horizontal, directed and weighted, limited penetrable, parametric, dual-perspective, sliding-window, online, multiplex and image graphs – and compares them with exact reference results; it measures degrees, motifs, time irreversibility and network features with surrogate tests, labels the graphs with the zones of statistical process control following the group's six-sigma approach (<em>Scientific Reports</em>, 2026), segments series through them with an exact contiguous-modularity method, and draws them as sight lines, arc diagrams, visibility matrices, zone ladders and scalograms. Graphs move to NetworkX, igraph, pandas and scikit-learn; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install visibgraph</code></p>
+        <p class="pip"><code>pip install visibgraph</code><code>conda install -c conda-forge visibgraph</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/visibgraph?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/visibgraph?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>15 modules</li><li>41 gallery examples</li><li>108-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/visibgraph/">Documentation</a>
@@ -563,6 +576,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/visibgraph/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/visibgraph/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/visibgraph" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/visibgraph" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24645791" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -575,7 +589,8 @@ footer .fine a{color:#DCE7F2}
         <h3>eqdisco</h3>
         <p class="en">Discovering Equations from Data with Python</p>
         <p class="desc">Symbolic regression and genetic programming for finding equations that explain data. The toolbox is the Python successor of the group's GP-OLS method (<em>Industrial &amp; Engineering Chemistry Research</em>, 2005), in which genetic programming proposes linear-in-parameters models and orthogonal least squares prunes their terms. Around it stand the main families of equation discovery – tree-based genetic programming with multi-objective selection and constant optimisation, multi-gene GP, sparse regression with SINDy and FFX, exhaustive and Bayesian search, grammar-guided and language-model-guided search – together with NARX and differential-equation identification, critical-equation classifiers and goal-oriented projections. Physical units and shape constraints bring in domain knowledge; simplification, validation, uncertainty and sensitivity analysis explain the results; export to C, MATLAB, Julia, Excel and PMML, a model registry and drift monitoring carry them into practice. Every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install eqdisco</code></p>
+        <p class="pip"><code>pip install eqdisco</code><code>conda install -c conda-forge eqdisco</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/eqdisco?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/eqdisco?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>16 estimators</li><li>41 gallery examples</li><li>152-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/eqdisco/">Documentation</a>
@@ -584,6 +599,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/eqdisco/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/eqdisco/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/eqdisco" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/eqdisco" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24646547" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -596,7 +612,8 @@ footer .fine a{color:#DCE7F2}
         <h3>mvtsa</h3>
         <p class="en">Segmentation, Warping and Clustering of Multivariate Time Series in Python</p>
         <p class="desc">Process data rarely come as isolated points: they are long multivariate records whose operating regimes, correlation structures and dynamics change over time. The toolbox cuts such records into homogeneous segments – with the group's PCA, dynamic PCA, recursive PCA, Fisher-information and fuzzy Gath–Geva methods next to cost-based search (bottom-up merge trees, optimal partitioning, PELT), Bayesian online, hidden Markov, self-supervised and consensus segmenters – and compares series with elastic measures: the dynamic time warping family, correlation-based and segment-level warping with dynamic PCA (Bankó &amp; Abonyi, <em>Expert Systems with Applications</em>, 2012), PLA-based distances, soft-DTW, edit distances and episode alignment. Clustering, representations, evaluation and validation, visualization and MLOps tools (pipelines, registry, drift monitoring, model cards) complete it; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install mvtsa</code></p>
+        <p class="pip"><code>pip install mvtsa</code><code>conda install -c conda-forge mvtsa</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/mvtsa?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/mvtsa?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0.1</li><li>8 subpackages</li><li>48 gallery examples</li><li>156-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/mvtsa/">Documentation</a>
@@ -605,6 +622,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/mvtsa/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/mvtsa/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/mvtsa" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/mvtsa" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24646850" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -617,7 +635,8 @@ footer .fine a{color:#DCE7F2}
         <h3>gkgnet</h3>
         <p class="en">Networks of News Attention in Python: Monitoring the Sustainable Development Goals with the GDELT Global Knowledge Graph</p>
         <p class="desc">The world's online news, tagged every fifteen minutes by the GDELT Global Knowledge Graph, shows which sustainability problems receive attention, where, and together with which other problems. The toolbox scans the public table on Google BigQuery once, at no cost within the free tier, keeps a compact table of the articles that touch a lens – the expert mapping of World Bank topics to the 17 SDGs is bundled – and turns it into goal interlinkages, attention time series, multilayer country comparisons and hypergraphs of goal combinations. It separates the goal links that the mapping itself creates from those supported by content, detects anomalies and lead–lag relations in attention, extracts closed goal combinations and topic backbones, and every BigQuery computation has a pandas twin verified against it on real data; the companion book explains each method and reproduces the published 2021 analyses. The bundled data cover 79.9 million SDG-coded articles from November 2025 to November 2026, with a case study of the water–energy–food–climate nexus in Hungary, the V4, the EU and the world.</p>
-        <p class="pip"><code>pip install gkgnet</code></p>
+        <p class="pip"><code>pip install gkgnet</code><code>conda install -c conda-forge gkgnet</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/gkgnet?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/gkgnet?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.1</li><li>79.9 M articles bundled</li><li>24 gallery examples</li><li>5 interactive views</li><li>104-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/gkgnet/">Documentation</a>
@@ -627,6 +646,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/gkgnet/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://complexsystemsintelligence.github.io/gkgnet/interactive/index.html" target="_blank" rel="noopener">Interactive</a>
           <a href="https://pypi.org/project/gkgnet/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/gkgnet" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/gkgnet" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24648014" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -639,7 +659,8 @@ footer .fine a{color:#DCE7F2}
         <h3>easyiec</h3>
         <p class="en">Interactive Evolutionary Computation in Python: Human, Simulated and AI Evaluators</p>
         <p class="desc">Some things are judged rather than computed: a controller response, a fermentation profile, a photo grading, a fractal, a melody. In interactive evolutionary computation the fitness function is replaced by an evaluator who looks at the candidates and chooses. The Python successor of the group's EASY-IEC toolbox (Madár, Abonyi &amp; Szeifert, <em>Computers &amp; Chemical Engineering</em>, 2005) runs fifteen interactive strategies – the self-adaptive EASY-IEC evolution strategy, interactive GA, CMA-ES, particle swarm, pairwise differential evolution, MAP-Elites, reference-point NSGA-II and preferential Bayesian optimization among them – through seven feedback protocols, with people, simulated users or vision–language judges (Claude, OpenAI-compatible, Gemini, local models) as evaluators. Hybrid evaluation hands uncertain queries to a person under a calibrated risk bound, and psychometric audits, swap tests and agreement statistics validate an AI judge before it replaces anyone; the companion book reports a measured validation study of two Claude models.</p>
-        <p class="pip"><code>pip install easyiec</code></p>
+        <p class="pip"><code>pip install easyiec</code><code>conda install -c conda-forge easyiec</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/easyiec?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/easyiec?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>15 strategies</li><li>38 gallery examples</li><li>116-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/easyiec/">Documentation</a>
@@ -648,6 +669,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/easyiec/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/easyiec/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/easyiec" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/easyiec" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24648439" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -660,7 +682,8 @@ footer .fine a{color:#DCE7F2}
         <h3>srdkit</h3>
         <p class="en">Sum of Ranking Differences in Python</p>
         <p class="desc">Which of the compared methods, models, laboratories or experts ranks the objects most like a reference, and is the agreement better than chance? The sum of ranking differences of Héberger (<em>TrAC</em>, 2010) answers both: the solutions and a gold standard – or a consensus fused from the data – are ranked, the absolute rank differences are summed, and a randomization test and cross-validation validate the result, with no weights at all. The package implements the whole SRD family with the exact null distribution for any number of objects and any ties, cross-validation tests and SRD-ANOVA, rank distances, weighted and soft SRD, the value-based DnE and DnM, utility-based SRD, the Promethee link, NMF-based many-objective ranking and SRD-ordered parallel coordinates, together with weights taken from the data and Héberger's statistically tested consensus of seven complementary methods as a standard for multicriteria decision making. New tools segment ranking sequences, map the solutions in the plane and diagnose the stability of a conclusion.</p>
-        <p class="pip"><code>pip install srdkit</code></p>
+        <p class="pip"><code>pip install srdkit</code><code>conda install -c conda-forge srdkit</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/srdkit?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/srdkit?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>K. Héberger, Á. Ipkovich, J. Abonyi</li><li>28 gallery examples</li><li>112-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/srdkit/">Documentation</a>
@@ -669,6 +692,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.epub">Book (EPUB)</a>
           <a href="https://complexsystemsintelligence.github.io/srdkit/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/srdkit/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/srdkit" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/srdkit" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24650551" target="_blank" rel="noopener">DOI</a>
         </div>
@@ -681,7 +705,8 @@ footer .fine a{color:#DCE7F2}
         <h3>survml</h3>
         <p class="en">Integrated Survival Analysis and Machine Learning in Python</p>
         <p class="desc">Survival analysis says how long it takes until an event – a failure, a dropout, a relapse, the end of a machine setup; integrated with machine learning it also says which groups behave differently, which combinations of earlier events trigger the outcome, which pathway leads where and how fast, and what makes a process step long. The package implements the integrated algorithms of the doctoral thesis of Róbert Csalódi: mixtures of local Weibull models with Gaussian and categorical operating regions, fitted by EM with censoring and read as Takagi–Sugeno fuzzy rules; frequent itemsets of triggering events linked to competing outcomes through cumulative incidence functions; frequent sequences and sequential rules with time-dependent confidences, now with a censoring-aware Aalen–Johansen estimator; and Cox-based root causes of long durations. Recent methods without a Python implementation complete it – Fine–Gray regression, pseudo-observations, restricted mean survival time, mixture cure models, survival stacking and conformal lower prediction bounds – all demonstrated on public clinical, educational and industrial data.</p>
-        <p class="pip"><code>pip install survml</code></p>
+        <p class="pip"><code>pip install survml</code><code>conda install -c conda-forge survml</code></p>
+        <p class="dl"><img src="https://img.shields.io/pypi/dm/survml?label=PyPI%20downloads&amp;color=0B3D6E" alt="PyPI downloads per month" loading="lazy"><img src="https://img.shields.io/conda/dn/conda-forge/survml?label=conda-forge%20downloads&amp;color=E07B39" alt="conda-forge downloads" loading="lazy"></p>
         <ul class="meta"><li>Version 1.0</li><li>R. Csalódi, J. Abonyi</li><li>14 gallery examples</li><li>92-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
         <div class="links">
           <a class="main" href="https://complexsystemsintelligence.github.io/survml/">Documentation</a>
@@ -689,6 +714,7 @@ footer .fine a{color:#DCE7F2}
           <a href="https://complexsystemsintelligence.github.io/survml/survml-book.pdf">Book (PDF)</a>
           <a href="https://complexsystemsintelligence.github.io/survml/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
           <a href="https://pypi.org/project/survml/" target="_blank" rel="noopener">PyPI</a>
+          <a href="https://anaconda.org/conda-forge/survml" target="_blank" rel="noopener">conda-forge</a>
           <a href="https://github.com/ComplexSystemsIntelligence/survml" target="_blank" rel="noopener">Source</a>
           <a href="https://doi.org/10.5281/zenodo.24851665" target="_blank" rel="noopener">DOI</a>
         </div>
