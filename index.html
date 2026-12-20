@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Complex Systems Intelligence · AbonyiLab – University of Pannonia</title>
-<meta name="description" content="Open textbooks, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, pysoftsensor, gkgnet, easyiec, srdkit, survml, alarmkit, hingekit and cocross Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
+<meta name="description" content="Research themes, research software (including the fuzzyclust, nocad, graphclust, hatvis, spmviz, visibgraph, eqdisco, mvtsa, pysoftsensor, gkgnet, easyiec, srdkit, survml, alarmkit, hingekit and cocross Python toolboxes) and data of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab) at the University of Pannonia, Veszprém, Hungary.">
 <meta name="theme-color" content="#285780">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -12,7 +12,7 @@
 <link rel="canonical" href="https://complexsystemsintelligence.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Complex Systems Intelligence · AbonyiLab">
-<meta property="og:description" content="Open textbooks, research software and data of the HUN-REN–PE Complex Systems Monitoring Research Group, University of Pannonia.">
+<meta property="og:description" content="Research, software, data and open textbooks of the HUN-REN–PE Complex Systems Monitoring Research Group, University of Pannonia.">
 <meta property="og:url" content="https://complexsystemsintelligence.github.io/">
 <meta property="og:image" content="https://complexsystemsintelligence.github.io/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -87,6 +87,10 @@ a:hover{color:var(--dark)}
 /* sections */
 section{padding:88px 0}
 section.alt{background:var(--wash)}
+.anchor{display:block;position:relative;top:-96px;visibility:hidden}
+.subhead{max-width:760px;margin:84px 0 30px}
+.subhead h3{font:900 clamp(24px,3vw,32px)/1.15 var(--head);color:var(--blue);margin:10px 0 12px;letter-spacing:-.3px}
+.subhead p{margin:0;color:var(--muted);font-size:17px}
 .shead{max-width:760px;margin-bottom:44px}
 .shead h2{font:900 clamp(30px,4vw,44px)/1.1 var(--head);color:var(--blue);margin:10px 0 16px;letter-spacing:-.4px}
 .shead p{margin:0;color:var(--muted);font-size:18px}
@@ -235,11 +239,10 @@ footer .fine a{color:#DCE7F2}
     <a class="brand" href="https://uni-pannon.hu" aria-label="University of Pannonia" target="_blank" rel="noopener"><img src="assets/logo/pe-logo-white.svg" alt="Pannon Egyetem – University of Pannonia" width="141" height="38"><span>Complex Systems<br>Intelligence</span></a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#textbooks">Textbooks</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#software">Software &amp; data</a></li>
-        <li><a href="#monographs">Books</a></li>
+        <li><a href="#textbooks">Textbooks</a></li>
+        <li><a href="#monographs">Monographs</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a class="ext" href="https://www.abonyilab.com" target="_blank" rel="noopener">abonyilab.com ↗</a></li>
       </ul>
@@ -255,31 +258,33 @@ footer .fine a{color:#DCE7F2}
     <a class="news" href="#cocross"><b>New</b> cocross – co-ordering many linked tables by crossing minimisation: one order per set for stars, chains, knowledge graphs and decision models, with an open book <span class="arr" aria-hidden="true">→</span></a>
     <div class="kicker">Helping complex socio-technical systems learn</div>
     <h1 id="hero-title">Complex Systems Intelligence</h1>
-    <p class="lead">Open textbooks, interactive learning tools, research software and data from the HUN-REN–PE Complex Systems Monitoring Research Group at the University of Pannonia.</p>
+    <p class="lead">Research, software, data and open books of the HUN-REN–PE Complex Systems Monitoring Research Group at the University of Pannonia – everything the group shares, in one place.</p>
     <div class="btns">
-      <a class="btn primary" href="#textbooks">Explore the open textbooks <span class="arr">↓</span></a>
-      <a class="btn ghost" href="https://www.abonyilab.com" target="_blank" rel="noopener">Visit the research group <span class="arr">↗</span></a>
+      <a class="btn primary" href="#research">Our research <span class="arr">↓</span></a>
+      <a class="btn ghost" href="#software">Software &amp; data <span class="arr">↓</span></a>
+      <a class="btn ghost" href="#textbooks">Open textbooks <span class="arr">↓</span></a>
     </div>
     <ul class="stats" aria-label="At a glance">
+      <li><b>6</b><span>research themes</span></li>
+      <li><b>16</b><span>Python toolboxes</span></li>
+      <li><b>16</b><span>open-access books</span></li>
       <li><b>5</b><span>open textbooks</span></li>
-      <li><b>87</b><span>textbook chapters</span></li>
       <li><b>89</b><span>Colab notebooks</span></li>
-      <li><b>75</b><span>Excel workbooks</span></li>
-      <li><b>51</b><span>browser practice apps</span></li>
     </ul>
   </div>
   <svg class="slant" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,100 1440,30 1440,40 0,110" fill="#E07B39"/><polygon points="0,110 1440,40 1440,110" fill="#fff"/></svg>
 </section>
 
-<section id="about" aria-labelledby="about-title">
+<section id="research" aria-labelledby="about-title">
+  <span id="about" class="anchor" aria-hidden="true"></span>
   <div class="wrap">
     <div class="about">
       <div>
-        <div class="kicker">About the group</div>
+        <div class="kicker">The research group</div>
         <div class="shead" style="margin-bottom:24px"><h2 id="about-title">From data to systems that learn</h2></div>
-        <p class="mission">We turn data from interconnected processes, organisations and regions into transparent models, monitoring tools and decision support.</p>
-        <p>This site is the open-education and open-science home of the <a href="https://www.abonyilab.com" target="_blank" rel="noopener">Complex Systems Monitoring Research Group</a> (AbonyiLab) at the <a href="https://uni-pannon.hu" target="_blank" rel="noopener">University of Pannonia</a>, Veszprém, Hungary. Alongside research, the group trains the engineers and data scientists who build such systems – and publishes the teaching materials openly, so that anyone can learn from them.</p>
-        <p>Research code and earlier toolboxes are available on <a href="https://github.com/abonyilab" target="_blank" rel="noopener">github.com/abonyilab</a>; news, publications and projects on <a href="https://www.abonyilab.com/about-us/news" target="_blank" rel="noopener">abonyilab.com</a>.</p>
+        <p class="mission">We help complex socio-technical systems learn: data from interconnected processes, organisations and regions become transparent models, monitoring tools and decision support.</p>
+        <p>The <a href="https://www.abonyilab.com" target="_blank" rel="noopener">HUN-REN–PE Complex Systems Monitoring Research Group</a> (AbonyiLab) at the <a href="https://uni-pannon.hu" target="_blank" rel="noopener">University of Pannonia</a>, Veszprém, Hungary, works where technical, organisational and environmental systems meet. We aim for models that people can trust and use, and we share the algorithms, software and data behind our papers openly.</p>
+        <p>This site is where everything the group makes public comes together: <a href="#software">Python toolboxes with their open-access books</a>, <a href="#data">datasets and research code</a>, <a href="#textbooks">open university textbooks</a> and our <a href="#monographs">published monographs</a>. News, projects and publications are on <a href="https://www.abonyilab.com/about-us/news" target="_blank" rel="noopener">abonyilab.com</a>.</p>
       </div>
       <aside class="facts" aria-label="Group facts">
         <dl>
@@ -292,7 +297,6 @@ footer .fine a{color:#DCE7F2}
         </dl>
       </aside>
     </div>
-
     <div class="flow" role="list" aria-label="How we work">
       <div class="step" role="listitem"><span class="tip"></span><h3>Interconnected systems</h3><p>Processes, organisations and regions that generate data</p></div>
       <div class="step" role="listitem"><span class="tip"></span><h3>Data</h3><p>Time series, event logs, text and networks from sensors and IT systems</p></div>
@@ -301,139 +305,19 @@ footer .fine a{color:#DCE7F2}
     </div>
     <div class="loop" aria-hidden="true"></div>
     <div class="loop-label">… and feedback that lets the socio-technical system learn</div>
-  </div>
-</section>
 
-<section id="textbooks" class="alt" aria-labelledby="tb-title">
-  <div class="wrap">
-    <div class="shead">
-      <div class="kicker">Open textbooks</div>
-      <h2 id="tb-title">Learn it, try it, run it</h2>
-      <p>Open-access university textbooks in Hungarian and English – Data Science is written in English. Each one is a searchable web book with printable PDF and EPUB editions, practice materials – browser apps or Excel templates – and Google Colab notebooks that run with one click.</p>
-    </div>
-
-    <div class="books">
-      <article class="book">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/data-mining/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/data-science.webp" type="image/webp"><img src="assets/covers/data-science.jpg" alt="" width="220" height="312"></picture></a>
-        <div class="body">
-          <div class="tag">Data science</div>
-          <h3>Data Science</h3>
-          <p class="en">A Tool for Efficiency – Theory and Practice in Python</p>
-          <p class="desc">From data preparation, clustering and association rules through predictive modelling and deep learning to anomaly detection, time series and text mining – built around two running cases, an online shop and a process plant.</p>
-          <ul class="meta"><li>2nd, fully revised edition</li><li>15 chapters</li><li>14 practice apps</li><li>15 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/data-mining/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/data-mining/teaching/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/data-mining" target="_blank" rel="noopener">Source</a>
-            <a href="https://complexsystemsintelligence.github.io/adatbanyaszat/" lang="hu">Hungarian edition: Adatbányászat</a>
-          </div>
-        </div>
-      </article>
-
-
-      <article class="book">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/biztonsagkritikus-rendszerek.webp" type="image/webp"><img src="assets/covers/biztonsagkritikus-rendszerek.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Safety engineering</div>
-          <h3>Biztonságkritikus rendszerek</h3>
-          <p class="en">Safety-Critical Systems: Risk, Reliability and Functional Safety</p>
-          <p class="desc">From accident models, HAZOP, FMEA and STPA through fault trees, Markov models and SIL verification to safety cases, machine learning and cybersecurity – with three running industrial cases.</p>
-          <ul class="meta"><li>Handbook + practical guide</li><li>18 chapters</li><li>12 labs</li><li>9 practice apps</li><li>7 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/biztonsagkritikus-rendszerek" target="_blank" rel="noopener">Source</a>
-            <a href="https://doi.org/10.5281/zenodo.24413011" target="_blank" rel="noopener">DOI</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="book" id="mi-kommunikacio">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/mi-kommunikacio.webp" type="image/webp"><img src="assets/covers/mi-kommunikacio.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Communication &amp; AI</div>
-          <h3>MI a kommunikációban</h3>
-          <p class="en">AI in Communication: Data Science and Artificial Intelligence as Effective Tools of Communication – Handbook and Practical Guide</p>
-          <p class="desc">Three stories run through the book: a university speaking to seventeen-year-old applicants, parents and partners at once; a light festival hit by a fake cancellation video two days before opening; and a small bakery that loses its own voice to AI copy while an AI assistant quietly starts sending it new customers. Through them the reader moves from how AI reshapes communication – mediated conversation, generative search, personas, synthetic media, chatbots, personalisation and agents – to ethics, the AI Act, text analysis and measurement. The practical guide turns every chapter into hands-on work: labs, a data-science workshop, vibe-coding and marketing guides, a prompt library, 29 installable skills and an open newsroom case study. No programming background needed.</p>
-          <ul class="meta"><li>Handbook + practical guide</li><li>17 chapters</li><li>16 labs</li><li>16 practice apps</li><li>4 Colab notebooks</li><li>29 skills</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/">Practical guide</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio" target="_blank" rel="noopener">Source</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="book" id="modellalapu-donteshozas">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/modellalapu-donteshozas.webp" type="image/webp"><img src="assets/covers/modellalapu-donteshozas.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Decision science</div>
-          <h3>Modellalapú döntéshozatal</h3>
-          <p class="en">Model-Based Decision Making: Thinking Tools, Multi-Criteria Methods and Interactive Decision Workshops</p>
-          <p class="desc">From framing the decision and generating alternatives through Pareto analysis, multi-criteria methods (AHP, TOPSIS, PROMETHEE, ELECTRE) and ranking comparison (SRD), elementary operations research (linear programming, the Hungarian method, inventory and queueing models), decision trees, Bayesian updating, Monte Carlo simulation and process capability to state-space dynamics, bifurcation and chaos, networks and cellular automata, game theory, externalities, team decisions and AI-assisted decision making – with seven running cases, 124 opening cards and copy-ready Python demos.</p>
-          <ul class="meta"><li>Textbook + decision workshop</li><li>28 chapters</li><li>28 practice apps</li><li>21 Excel workbooks</li><li>21 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/gyakorlat/">Workshop</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas" target="_blank" rel="noopener">Source</a>
-            <a href="https://doi.org/10.5281/zenodo.24646794" target="_blank" rel="noopener">DOI</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="book">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/rendszermernokseg/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/rendszermernokseg.webp" type="image/webp"><img src="assets/covers/rendszermernokseg.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Systems engineering</div>
-          <h3>Rendszermérnöki ismeretek és módszerek</h3>
-          <p class="en">Systems Engineering: From Idea to Working System along the V-Model</p>
-          <p class="desc">Following the V-model from stakeholders and requirements through architecture, decision making, human-centred design and risk to verification, validation and operation – with three running cases and a practical guide of method sheets.</p>
-          <ul class="meta"><li>Handbook + practical guide</li><li>26 chapters</li><li>55 method sheets</li><li>54 Excel templates</li><li>46 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/rendszermernokseg/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/rendszermernokseg" target="_blank" rel="noopener">Source</a>
-            <a href="https://doi.org/10.5281/zenodo.24414135" target="_blank" rel="noopener">DOI</a>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <div class="series" aria-label="How the textbooks are made">
-      <div><b>Read anywhere</b><span>Searchable web book, printable PDF and EPUB for e-readers</span></div>
-      <div><b>Try it in the browser</b><span>Practice apps and Excel templates with no installation; Colab notebooks that run with one click</span></div>
-      <div><b>Reproducible</b><span>Figures drawn in TikZ; worked examples reproducible from the repositories</span></div>
-      <div><b>Open and citable</b><span>Creative Commons licences for text, MIT for code; releases archived on Zenodo</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="research" aria-labelledby="ra-title">
-  <div class="wrap">
-    <div class="shead">
-      <div class="kicker">Research areas</div>
-      <h2 id="ra-title">Where the textbooks come from</h2>
-      <p>The teaching materials grow out of the group's research. Each area links to its pages, projects and publications on abonyilab.com.</p>
+    <div class="subhead" id="themes">
+      <div class="kicker">Research themes</div>
+      <h3>Six themes, one way of working</h3>
+      <p>The software, data and teaching materials on this site grow out of these themes. Each card leads to the theme's projects and publications on abonyilab.com.</p>
     </div>
     <div class="areas">
       <a class="area" href="https://www.abonyilab.com/ai-data-science" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">01</div><h3>AI &amp; data science</h3><p>Large language models, clustering and classification, fuzzy modelling, process mining, time-series and text mining, visualisation</p></a>
       <a class="area" href="https://www.abonyilab.com/industry-4-0-5-0" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">02</div><h3>Industry 4.0 &amp; 5.0</h3><p>Digital twins, Operator 4.0/5.0 and human aspects, indoor positioning, IoT, MES, production management</p></a>
-      <a class="area" href="https://www.abonyilab.com/systems-engineering" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">03</div><h3>Systems engineering</h3><p>Process monitoring and control, soft sensors, data reconciliation, alarm, quality, safety and risk management</p></a>
-      <a class="area" href="https://www.abonyilab.com/network-science" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">04</div><h3>Network science</h3><p>Structural analysis, controllability and observability of complex networks</p></a>
-      <a class="area" href="https://www.abonyilab.com/optimization" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">05</div><h3>Optimisation</h3><p>Evolutionary and multi-objective optimisation, design of experiments, reinforcement learning, optimisation under uncertainty</p></a>
-      <a class="area" href="https://www.abonyilab.com/environment-sustainability" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">06</div><h3>Sustainability</h3><p>Environmental monitoring, sustainable development goals, circular economy, climate change</p></a>
+      <a class="area" href="https://www.abonyilab.com/environment-sustainability" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">03</div><h3>Sustainability</h3><p>Environmental monitoring, sustainable development goals, circular economy, climate change</p></a>
+      <a class="area" href="https://www.abonyilab.com/systems-engineering" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">04</div><h3>Systems engineering</h3><p>Process monitoring and control, soft sensors, data reconciliation, alarm, quality, safety and risk management</p></a>
+      <a class="area" href="https://www.abonyilab.com/network-science" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">05</div><h3>Network science</h3><p>Structural analysis, controllability and observability of complex networks</p></a>
+      <a class="area" href="https://www.abonyilab.com/optimization" target="_blank" rel="noopener"><span class="go">↗</span><div class="n">06</div><h3>Optimisation</h3><p>Evolutionary and multi-objective optimisation, design of experiments, reinforcement learning, optimisation under uncertainty</p></a>
     </div>
   </div>
 </section>
@@ -443,6 +327,7 @@ footer .fine a{color:#DCE7F2}
     <div class="shead">
       <div class="kicker">Software and data</div>
       <h2 id="sw-title">Tools and datasets to build on</h2>
+      <p>Python toolboxes that turn our methods into working code. Each comes with documentation, runnable gallery examples and an open-access companion book (CC BY 4.0) that explains the methods and computes every figure with the package. Datasets, research code and the MATLAB predecessors follow below.</p>
     </div>
     <article class="book wide" id="fuzzyclust">
       <a class="cover" href="https://complexsystemsintelligence.github.io/fuzzyclust/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/fuzzyclust.webp" type="image/webp"><img src="assets/covers/fuzzyclust.jpg" alt="" width="220" height="311"></picture></a>
@@ -778,7 +663,7 @@ footer .fine a{color:#DCE7F2}
         </div>
       </div>
     </article>
-    <div class="sw">
+    <div class="sw" id="data">
       <article>
         <h3>Research code</h3>
         <ul>
@@ -817,29 +702,130 @@ footer .fine a{color:#DCE7F2}
   </div>
 </section>
 
-<section id="monographs" aria-labelledby="mono-title">
+<section id="textbooks" aria-labelledby="tb-title">
+  <div class="wrap">
+    <div class="shead">
+      <div class="kicker">Open textbooks</div>
+      <h2 id="tb-title">Learn it, try it, run it</h2>
+      <p>The group's teaching builds on the same research and the same tools. These open-access university textbooks are written in Hungarian and English – Data Science is written in English. Each one is a searchable web book with printable PDF and EPUB editions, practice materials – browser apps or Excel templates – and Google Colab notebooks that run with one click.</p>
+    </div>
+
+    <div class="books">
+      <article class="book">
+        <a class="cover" href="https://complexsystemsintelligence.github.io/data-mining/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/data-science.webp" type="image/webp"><img src="assets/covers/data-science.jpg" alt="" width="220" height="312"></picture></a>
+        <div class="body">
+          <div class="tag">Data science</div>
+          <h3>Data Science</h3>
+          <p class="en">A Tool for Efficiency – Theory and Practice in Python</p>
+          <p class="desc">From data preparation, clustering and association rules through predictive modelling and deep learning to anomaly detection, time series and text mining – built around two running cases, an online shop and a process plant.</p>
+          <ul class="meta"><li>2nd, fully revised edition</li><li>15 chapters</li><li>14 practice apps</li><li>15 Colab notebooks</li></ul>
+          <div class="links">
+            <a class="main" href="https://complexsystemsintelligence.github.io/data-mining/">Read online</a>
+            <a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.pdf">PDF</a>
+            <a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.epub">EPUB</a>
+            <a href="https://complexsystemsintelligence.github.io/data-mining/teaching/">Slides &amp; quizzes</a>
+            <a href="https://github.com/ComplexSystemsIntelligence/data-mining" target="_blank" rel="noopener">Source</a>
+            <a href="https://complexsystemsintelligence.github.io/adatbanyaszat/" lang="hu">Hungarian edition: Adatbányászat</a>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="book">
+        <a class="cover" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/biztonsagkritikus-rendszerek.webp" type="image/webp"><img src="assets/covers/biztonsagkritikus-rendszerek.jpg" alt="" width="220" height="311"></picture></a>
+        <div class="body">
+          <div class="tag">Safety engineering</div>
+          <h3>Biztonságkritikus rendszerek</h3>
+          <p class="en">Safety-Critical Systems: Risk, Reliability and Functional Safety</p>
+          <p class="desc">From accident models, HAZOP, FMEA and STPA through fault trees, Markov models and SIL verification to safety cases, machine learning and cybersecurity – with three running industrial cases.</p>
+          <ul class="meta"><li>Handbook + practical guide</li><li>18 chapters</li><li>12 labs</li><li>9 practice apps</li><li>7 Colab notebooks</li></ul>
+          <div class="links">
+            <a class="main" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/">Read online</a>
+            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.pdf">PDF</a>
+            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.epub">EPUB</a>
+            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/oktatas/">Slides &amp; quizzes</a>
+            <a href="https://github.com/ComplexSystemsIntelligence/biztonsagkritikus-rendszerek" target="_blank" rel="noopener">Source</a>
+            <a href="https://doi.org/10.5281/zenodo.24413011" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" id="mi-kommunikacio">
+        <a class="cover" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/mi-kommunikacio.webp" type="image/webp"><img src="assets/covers/mi-kommunikacio.jpg" alt="" width="220" height="311"></picture></a>
+        <div class="body">
+          <div class="tag">Communication &amp; AI</div>
+          <h3>MI a kommunikációban</h3>
+          <p class="en">AI in Communication: Data Science and Artificial Intelligence as Effective Tools of Communication – Handbook and Practical Guide</p>
+          <p class="desc">Three stories run through the book: a university speaking to seventeen-year-old applicants, parents and partners at once; a light festival hit by a fake cancellation video two days before opening; and a small bakery that loses its own voice to AI copy while an AI assistant quietly starts sending it new customers. Through them the reader moves from how AI reshapes communication – mediated conversation, generative search, personas, synthetic media, chatbots, personalisation and agents – to ethics, the AI Act, text analysis and measurement. The practical guide turns every chapter into hands-on work: labs, a data-science workshop, vibe-coding and marketing guides, a prompt library, 29 installable skills and an open newsroom case study. No programming background needed.</p>
+          <ul class="meta"><li>Handbook + practical guide</li><li>17 chapters</li><li>16 labs</li><li>16 practice apps</li><li>4 Colab notebooks</li><li>29 skills</li></ul>
+          <div class="links">
+            <a class="main" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">Read online</a>
+            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.pdf">PDF</a>
+            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.epub">EPUB</a>
+            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/">Practical guide</a>
+            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/">Slides &amp; quizzes</a>
+            <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio" target="_blank" rel="noopener">Source</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="book" id="modellalapu-donteshozas">
+        <a class="cover" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/modellalapu-donteshozas.webp" type="image/webp"><img src="assets/covers/modellalapu-donteshozas.jpg" alt="" width="220" height="311"></picture></a>
+        <div class="body">
+          <div class="tag">Decision science</div>
+          <h3>Modellalapú döntéshozatal</h3>
+          <p class="en">Model-Based Decision Making: Thinking Tools, Multi-Criteria Methods and Interactive Decision Workshops</p>
+          <p class="desc">From framing the decision and generating alternatives through Pareto analysis, multi-criteria methods (AHP, TOPSIS, PROMETHEE, ELECTRE) and ranking comparison (SRD), elementary operations research (linear programming, the Hungarian method, inventory and queueing models), decision trees, Bayesian updating, Monte Carlo simulation and process capability to state-space dynamics, bifurcation and chaos, networks and cellular automata, game theory, externalities, team decisions and AI-assisted decision making – with seven running cases, 124 opening cards and copy-ready Python demos.</p>
+          <ul class="meta"><li>Textbook + decision workshop</li><li>28 chapters</li><li>28 practice apps</li><li>21 Excel workbooks</li><li>21 Colab notebooks</li></ul>
+          <div class="links">
+            <a class="main" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/">Read online</a>
+            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.pdf">PDF</a>
+            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.epub">EPUB</a>
+            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/gyakorlat/">Workshop</a>
+            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/oktatas/">Slides &amp; quizzes</a>
+            <a href="https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas" target="_blank" rel="noopener">Source</a>
+            <a href="https://doi.org/10.5281/zenodo.24646794" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="book">
+        <a class="cover" href="https://complexsystemsintelligence.github.io/rendszermernokseg/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/rendszermernokseg.webp" type="image/webp"><img src="assets/covers/rendszermernokseg.jpg" alt="" width="220" height="311"></picture></a>
+        <div class="body">
+          <div class="tag">Systems engineering</div>
+          <h3>Rendszermérnöki ismeretek és módszerek</h3>
+          <p class="en">Systems Engineering: From Idea to Working System along the V-Model</p>
+          <p class="desc">Following the V-model from stakeholders and requirements through architecture, decision making, human-centred design and risk to verification, validation and operation – with three running cases and a practical guide of method sheets.</p>
+          <ul class="meta"><li>Handbook + practical guide</li><li>26 chapters</li><li>55 method sheets</li><li>54 Excel templates</li><li>46 Colab notebooks</li></ul>
+          <div class="links">
+            <a class="main" href="https://complexsystemsintelligence.github.io/rendszermernokseg/">Read online</a>
+            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.pdf">PDF</a>
+            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.epub">EPUB</a>
+            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/oktatas/">Slides &amp; quizzes</a>
+            <a href="https://github.com/ComplexSystemsIntelligence/rendszermernokseg" target="_blank" rel="noopener">Source</a>
+            <a href="https://doi.org/10.5281/zenodo.24414135" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="series" aria-label="How the textbooks are made">
+      <div><b>Read anywhere</b><span>Searchable web book, printable PDF and EPUB for e-readers</span></div>
+      <div><b>Try it in the browser</b><span>Practice apps and Excel templates with no installation; Colab notebooks that run with one click</span></div>
+      <div><b>Reproducible</b><span>Figures drawn in TikZ; worked examples reproducible from the repositories</span></div>
+      <div><b>Open and citable</b><span>Creative Commons licences for text, MIT for code; releases archived on Zenodo</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="monographs" class="alt" aria-labelledby="mono-title">
   <div class="wrap">
     <div class="shead">
       <div class="kicker">Monographs</div>
-      <h2 id="mono-title">Books by the group</h2>
+      <h2 id="mono-title">Books with international publishers</h2>
+      <p>Research monographs published by Springer and Birkhäuser. The open-access books that accompany the Python toolboxes are listed with each toolbox under <a href="#software">Software and data</a>.</p>
     </div>
     <ul class="mono">
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/cocross/book/">Seeing Structure in Linked Tables: Co-Ordering Many Matrices by Crossing Minimisation. The cocross Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/cocross/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/cocross/cocross-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/cocross/cocross-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/hingekit/book/">Hinging Hyperplanes in Python: The hingekit Toolbox</a><span class="au">T. Kenesei, J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/hingekit/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/hingekit/hingekit-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/hingekit/hingekit-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/pysoftsensor/book/">Soft Sensors in Python: A Lifecycle Methodology with pysoftsensor</a><span class="au">J. Abonyi, A. Kummer, P. P. Hanzelik · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/pysoftsensor/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/pysoftsensor/pysoftsensor-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/pysoftsensor/pysoftsensor-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/alarmkit/book/">Data-Driven Alarm Management in Python: The alarmkit Toolbox</a><span class="au">G. Dörgő, L. Bántay, J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/alarmkit/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/alarmkit/alarmkit-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/alarmkit/alarmkit-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/survml/book/">Integrated Survival Analysis and Machine Learning in Python: The survml Toolbox</a><span class="au">R. Csalódi, J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/survml/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/survml/survml-book.pdf">PDF</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/srdkit/book/">Sum of Ranking Differences in Python: The srdkit Toolbox</a><span class="au">K. Héberger, Á. Ipkovich, J. Abonyi · HUN-REN Research Centre for Natural Sciences and University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/srdkit/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/easyiec/book/">Interactive Evolutionary Computation in Python: Human, Simulated and AI Evaluators. The easyiec Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/easyiec/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/gkgnet/book/">Networks of News Attention in Python: Monitoring the Sustainable Development Goals with the GDELT Global Knowledge Graph</a><span class="au">J. Abonyi, T. Czvetkó, A. Ficsor, G. Honti, V. Sebestyén · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/gkgnet/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/mvtsa/book/">Segmentation, Warping and Clustering of Multivariate Time Series in Python: The mvtsa Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/mvtsa/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Discovering Equations from Data with Python: Symbolic Regression, Genetic Programming and the eqdisco Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Visibility Graphs of Time Series in Python: The visibgraph Toolbox</a><span class="au">J. Abonyi, M. Ferenczi, A. Kummer · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/spmviz/book/">Mining and Visualizing Frequent Sequences in Python: The spmviz Toolbox</a><span class="au">J. Abonyi, L. Bántay · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/spmviz/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/hatvis/book/">Hypergraph Analysis and Visualization in Python: The hatvis Toolbox</a><span class="au">J. Abonyi, T. Czvetkó, A. Ficsor · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/hatvis/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/graphclust/book/">Graph-Based Clustering and Data Visualization in Python: The graphclust Toolbox</a><span class="au">Á. Vathy-Fogarassy, J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/graphclust/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/graphclust/graphclust-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/graphclust/graphclust-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/nocad/book/">Network-Based Controllability and Observability Analysis in Python: The nocad Toolbox</a><span class="au">J. Abonyi, D. Leitold, Á. Vathy-Fogarassy · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/nocad/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.epub">EPUB</a></span></div></li>
-      <li><span class="y">2026</span><div><a href="https://complexsystemsintelligence.github.io/fuzzyclust/book/">Fuzzy Clustering and Data Analysis in Python: The fuzzyclust Toolbox</a><span class="au">J. Abonyi · University of Pannonia, open access (CC BY 4.0) · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/book/">Read online</a> · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.pdf">PDF</a> · <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.epub">EPUB</a></span></div></li>
       <li><span class="y">2024</span><div><a href="https://doi.org/10.1007/978-3-031-47444-6" target="_blank" rel="noopener">Ontology-Based Development of Industry 4.0 and 5.0 Solutions for Smart Manufacturing and Production</a><span class="au">J. Abonyi, L. Nagy, T. Ruppert · Springer</span></div></li>
       <li><span class="y">2020</span><div><a href="https://doi.org/10.1007/978-3-030-53103-4" target="_blank" rel="noopener">Are Regions Prepared for Industry 4.0? The Industry 4.0+ Indicator System for Assessment</a><span class="au">J. Abonyi, T. Czvetkó, G. M. Honti · Springer</span></div></li>
       <li><span class="y">2020</span><div><a href="https://doi.org/10.1007/978-3-030-36472-4" target="_blank" rel="noopener">Network-Based Analysis of Dynamical Systems</a><span class="au">D. Leitold, Á. Vathy-Fogarassy, J. Abonyi · Springer</span></div></li>
@@ -851,7 +837,7 @@ footer .fine a{color:#DCE7F2}
   </div>
 </section>
 
-<section id="contact" class="alt" aria-labelledby="ct-title">
+<section id="contact" aria-labelledby="ct-title">
   <div class="wrap">
     <div class="shead">
       <div class="kicker">People and contact</div>
