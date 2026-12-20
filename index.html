@@ -142,7 +142,7 @@ section.alt{background:var(--wash)}
 .book .pip{margin:0 0 18px;font:600 15px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--dark)}
 .book .pip code{display:inline-block;background:var(--wash);border:1px solid var(--line);border-radius:8px;padding:9px 13px}
 .book .soon{font:700 13.5px/1 var(--head);color:var(--muted);padding:10px 13px;border-radius:8px;background:var(--wash);border:1.5px dashed var(--line)}
-.series{margin-top:46px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.series{margin-top:34px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);background:#fff}
 .series div{padding:22px 24px;border-right:1px solid var(--line)}
 .series div:last-child{border-right:0}
 .series b{display:block;font:900 17px/1.25 var(--head);color:var(--blue);margin-bottom:6px}
@@ -612,102 +612,67 @@ footer .fine a{color:#DCE7F2}
       <p>The group's teaching builds on the same research and the same tools. These open-access university textbooks are written in Hungarian and English – Data Science is written in English. Each one is a searchable web book with printable PDF and EPUB editions, practice materials – browser apps or Excel templates – and Google Colab notebooks that run with one click.</p>
     </div>
 
-    <div class="books">
-      <article class="book">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/data-mining/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/data-science.webp" type="image/webp"><img src="assets/covers/data-science.jpg" alt="" width="220" height="312"></picture></a>
-        <div class="body">
-          <div class="tag">Data science</div>
-          <h3>Data Science</h3>
-          <p class="en">A Tool for Efficiency – Theory and Practice in Python</p>
-          <p class="desc">From data preparation, clustering and association rules through predictive modelling and deep learning to anomaly detection, time series and text mining – built around two running cases, an online shop and a process plant.</p>
-          <ul class="meta"><li>2nd, fully revised edition</li><li>15 chapters</li><li>14 practice apps</li><li>15 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/data-mining/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/data-mining/teaching/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/data-mining" target="_blank" rel="noopener">Source</a>
-            <a href="https://complexsystemsintelligence.github.io/adatbanyaszat/" lang="hu">Hungarian edition: Adatbányászat</a>
-          </div>
+    <div class="chips" role="group" aria-label="Filter textbooks">
+      <button type="button" class="chip on" data-g="all" aria-pressed="true">All 5</button>
+      <button type="button" class="chip" data-g="ai" aria-pressed="false">AI &amp; data science <span>2</span></button>
+      <button type="button" class="chip" data-g="sys" aria-pressed="false">Systems engineering <span>2</span></button>
+      <button type="button" class="chip" data-g="dec" aria-pressed="false">Decision making <span>1</span></button>
+    </div>
+    <div class="tools">
+      <article class="tool" id="data-science" data-group="ai">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/data-mining/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/data-science.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/data-science.jpg" width="72"/></picture></a>
+          <div><div class="tag">AI &amp; data science</div><h3>Data Science</h3><p class="en">A Tool for Efficiency – Theory and Practice in Python</p></div>
         </div>
+        <p class="desc">From data preparation, clustering and association rules through predictive modelling and deep learning to anomaly detection, time series and text mining – built around two running cases, an online shop and a process plant.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">English · 2nd, fully revised edition · 15 chapters · 14 practice apps · 15 Colab notebooks</p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/data-mining/">Read online</a><a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.pdf">PDF</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/data-mining/data-mining.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/data-mining/teaching/">Slides &amp; quizzes</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/data-mining" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/adatbanyaszat/" lang="hu">Hungarian edition: Adatbányászat</a></div>
       </article>
-
-
-      <article class="book">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/biztonsagkritikus-rendszerek.webp" type="image/webp"><img src="assets/covers/biztonsagkritikus-rendszerek.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Safety engineering</div>
-          <h3>Biztonságkritikus rendszerek</h3>
-          <p class="en">Safety-Critical Systems: Risk, Reliability and Functional Safety</p>
-          <p class="desc">From accident models, HAZOP, FMEA and STPA through fault trees, Markov models and SIL verification to safety cases, machine learning and cybersecurity – with three running industrial cases.</p>
-          <ul class="meta"><li>Handbook + practical guide</li><li>18 chapters</li><li>12 labs</li><li>9 practice apps</li><li>7 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/biztonsagkritikus-rendszerek" target="_blank" rel="noopener">Source</a>
-            <a href="https://doi.org/10.5281/zenodo.24413011" target="_blank" rel="noopener">DOI</a>
-          </div>
+      <article class="tool" id="mi-kommunikacio" data-group="ai">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/mi-kommunikacio.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/mi-kommunikacio.jpg" width="72"/></picture></a>
+          <div><div class="tag">AI &amp; data science</div><h3 lang="hu">MI a kommunikációban</h3><p class="en">AI in Communication: Data Science and Artificial Intelligence as Effective Tools of Communication – Handbook and Practical Guide</p></div>
         </div>
+        <p class="desc">Three stories run through the book: a university speaking to seventeen-year-old applicants, parents and partners at once; a light festival hit by a fake cancellation video two days before opening; and a small bakery that loses its own voice to AI copy while an AI assistant quietly starts sending it new customers. Through them the reader moves from how AI reshapes communication – mediated conversation, generative search, personas, synthetic media, chatbots, personalisation and agents – to ethics, the AI Act, text analysis and measurement. The practical guide turns every chapter into hands-on work: labs, a data-science workshop, vibe-coding and marketing guides, a prompt library, 29 installable skills and an open newsroom case study. No programming background needed.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">Hungarian · Handbook + practical guide · 17 chapters · 16 labs · 16 practice apps · 4 Colab notebooks · 29 skills</p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">Read online</a><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.pdf">PDF</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/">Practical guide</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/">Slides &amp; quizzes</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio" rel="noopener" target="_blank">Source</a></div>
       </article>
-
-      <article class="book" id="mi-kommunikacio">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/mi-kommunikacio.webp" type="image/webp"><img src="assets/covers/mi-kommunikacio.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Communication &amp; AI</div>
-          <h3>MI a kommunikációban</h3>
-          <p class="en">AI in Communication: Data Science and Artificial Intelligence as Effective Tools of Communication – Handbook and Practical Guide</p>
-          <p class="desc">Three stories run through the book: a university speaking to seventeen-year-old applicants, parents and partners at once; a light festival hit by a fake cancellation video two days before opening; and a small bakery that loses its own voice to AI copy while an AI assistant quietly starts sending it new customers. Through them the reader moves from how AI reshapes communication – mediated conversation, generative search, personas, synthetic media, chatbots, personalisation and agents – to ethics, the AI Act, text analysis and measurement. The practical guide turns every chapter into hands-on work: labs, a data-science workshop, vibe-coding and marketing guides, a prompt library, 29 installable skills and an open newsroom case study. No programming background needed.</p>
-          <ul class="meta"><li>Handbook + practical guide</li><li>17 chapters</li><li>16 labs</li><li>16 practice apps</li><li>4 Colab notebooks</li><li>29 skills</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/mi-kommunikacio/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/kezikonyv/mi-a-kommunikacioban.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/gyakorlat/">Practical guide</a>
-            <a href="https://complexsystemsintelligence.github.io/mi-kommunikacio/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/mi-kommunikacio" target="_blank" rel="noopener">Source</a>
-          </div>
+      <article class="tool" id="rendszermernokseg" data-group="sys">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/rendszermernokseg/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/rendszermernokseg.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/rendszermernokseg.jpg" width="72"/></picture></a>
+          <div><div class="tag">Systems engineering</div><h3 lang="hu">Rendszermérnöki ismeretek és módszerek</h3><p class="en">Systems Engineering: From Idea to Working System along the V-Model</p></div>
         </div>
+        <p class="desc">Following the V-model from stakeholders and requirements through architecture, decision making, human-centred design and risk to verification, validation and operation – with three running cases and a practical guide of method sheets.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">Hungarian · Handbook + practical guide · 26 chapters · 55 method sheets · 54 Excel templates · 46 Colab notebooks</p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/rendszermernokseg/">Read online</a><a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.pdf">PDF</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/oktatas/">Slides &amp; quizzes</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/rendszermernokseg" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24414135" rel="noopener" target="_blank">DOI</a></div>
       </article>
-
-      <article class="book" id="modellalapu-donteshozas">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/modellalapu-donteshozas.webp" type="image/webp"><img src="assets/covers/modellalapu-donteshozas.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Decision science</div>
-          <h3>Modellalapú döntéshozatal</h3>
-          <p class="en">Model-Based Decision Making: Thinking Tools, Multi-Criteria Methods and Interactive Decision Workshops</p>
-          <p class="desc">From framing the decision and generating alternatives through Pareto analysis, multi-criteria methods (AHP, TOPSIS, PROMETHEE, ELECTRE) and ranking comparison (SRD), elementary operations research (linear programming, the Hungarian method, inventory and queueing models), decision trees, Bayesian updating, Monte Carlo simulation and process capability to state-space dynamics, bifurcation and chaos, networks and cellular automata, game theory, externalities, team decisions and AI-assisted decision making – with seven running cases, 124 opening cards and copy-ready Python demos.</p>
-          <ul class="meta"><li>Textbook + decision workshop</li><li>28 chapters</li><li>28 practice apps</li><li>21 Excel workbooks</li><li>21 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/gyakorlat/">Workshop</a>
-            <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas" target="_blank" rel="noopener">Source</a>
-            <a href="https://doi.org/10.5281/zenodo.24646794" target="_blank" rel="noopener">DOI</a>
-          </div>
+      <article class="tool" id="biztonsagkritikus-rendszerek" data-group="sys">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/biztonsagkritikus-rendszerek.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/biztonsagkritikus-rendszerek.jpg" width="72"/></picture></a>
+          <div><div class="tag">Systems engineering</div><h3 lang="hu">Biztonságkritikus rendszerek</h3><p class="en">Safety-Critical Systems: Risk, Reliability and Functional Safety</p></div>
         </div>
+        <p class="desc">From accident models, HAZOP, FMEA and STPA through fault trees, Markov models and SIL verification to safety cases, machine learning and cybersecurity – with three running industrial cases.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">Hungarian · Handbook + practical guide · 18 chapters · 12 labs · 9 practice apps · 7 Colab notebooks</p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/">Read online</a><a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.pdf">PDF</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/kezikonyv/biztonsagkritikus-rendszerek.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/oktatas/">Slides &amp; quizzes</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/biztonsagkritikus-rendszerek" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24413011" rel="noopener" target="_blank">DOI</a></div>
       </article>
-
-      <article class="book">
-        <a class="cover" href="https://complexsystemsintelligence.github.io/rendszermernokseg/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/rendszermernokseg.webp" type="image/webp"><img src="assets/covers/rendszermernokseg.jpg" alt="" width="220" height="311"></picture></a>
-        <div class="body">
-          <div class="tag">Systems engineering</div>
-          <h3>Rendszermérnöki ismeretek és módszerek</h3>
-          <p class="en">Systems Engineering: From Idea to Working System along the V-Model</p>
-          <p class="desc">Following the V-model from stakeholders and requirements through architecture, decision making, human-centred design and risk to verification, validation and operation – with three running cases and a practical guide of method sheets.</p>
-          <ul class="meta"><li>Handbook + practical guide</li><li>26 chapters</li><li>55 method sheets</li><li>54 Excel templates</li><li>46 Colab notebooks</li></ul>
-          <div class="links">
-            <a class="main" href="https://complexsystemsintelligence.github.io/rendszermernokseg/">Read online</a>
-            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.pdf">PDF</a>
-            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/kezikonyv/rendszermernokseg-kezikonyv.epub">EPUB</a>
-            <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/oktatas/">Slides &amp; quizzes</a>
-            <a href="https://github.com/ComplexSystemsIntelligence/rendszermernokseg" target="_blank" rel="noopener">Source</a>
-            <a href="https://doi.org/10.5281/zenodo.24414135" target="_blank" rel="noopener">DOI</a>
-          </div>
+      <article class="tool" id="modellalapu-donteshozas" data-group="dec">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/modellalapu-donteshozas.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/modellalapu-donteshozas.jpg" width="72"/></picture></a>
+          <div><div class="tag">Decision making</div><h3 lang="hu">Modellalapú döntéshozatal</h3><p class="en">Model-Based Decision Making: Thinking Tools, Multi-Criteria Methods and Interactive Decision Workshops</p></div>
         </div>
+        <p class="desc">From framing the decision and generating alternatives through Pareto analysis, multi-criteria methods (AHP, TOPSIS, PROMETHEE, ELECTRE) and ranking comparison (SRD), elementary operations research (linear programming, the Hungarian method, inventory and queueing models), decision trees, Bayesian updating, Monte Carlo simulation and process capability to state-space dynamics, bifurcation and chaos, networks and cellular automata, game theory, externalities, team decisions and AI-assisted decision making – with seven running cases, 124 opening cards and copy-ready Python demos.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">Hungarian · Textbook + decision workshop · 28 chapters · 28 practice apps · 21 Excel workbooks · 21 Colab notebooks</p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/">Read online</a><a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.pdf">PDF</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/kezikonyv/modellalapu-donteshozas.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/gyakorlat/">Workshop</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/oktatas/">Slides &amp; quizzes</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24646794" rel="noopener" target="_blank">DOI</a></div>
       </article>
     </div>
 
@@ -819,15 +784,17 @@ footer .fine a{color:#DCE7F2}
 </script>
 <script>
 (function(){
-  var chips=document.querySelectorAll('.chip'), tools=document.querySelectorAll('.tool');
-  chips.forEach(function(c){c.addEventListener('click',function(){var g=c.dataset.g;
-    chips.forEach(function(x){var on=x===c;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
-    tools.forEach(function(t){t.hidden=!(g==='all'||t.dataset.group===g);});});});
+  document.querySelectorAll('.chips').forEach(function(box){
+    var cs=box.querySelectorAll('.chip'), ts=box.parentNode.querySelectorAll('.tool');
+    cs.forEach(function(c){c.addEventListener('click',function(){var g=c.dataset.g;
+      cs.forEach(function(x){var on=x===c;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
+      ts.forEach(function(t){t.hidden=!(g==='all'||t.dataset.group===g);});});});});
+  var tools=document.querySelectorAll('.tool');
   tools.forEach(function(t){var b=t.querySelector('.more'),d=t.querySelector('.desc');
     if(d.scrollHeight<=d.clientHeight+2){b.hidden=true;}
     b.addEventListener('click',function(){var o=t.classList.toggle('open');b.textContent=o?'Less':'More';b.setAttribute('aria-expanded',o);});});
   function reveal(){var id=location.hash.slice(1),t=id&&document.getElementById(id);
-    if(t&&t.classList.contains('tool')&&t.hidden){chips[0].click();t.scrollIntoView();}}
+    if(t&&t.classList.contains('tool')&&t.hidden){t.closest('section').querySelector('.chip').click();t.scrollIntoView();}}
   window.addEventListener('hashchange',reveal);reveal();
 })();
 </script>
