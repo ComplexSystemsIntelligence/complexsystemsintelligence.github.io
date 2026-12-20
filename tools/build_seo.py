@@ -30,7 +30,7 @@ TEXTBOOK_SITEMAPS = [
     "rendszermernokseg/kezikonyv/sitemap.xml", "rendszermernokseg/gyakorlat/sitemap.xml",
 ]
 # documented on GitHub Pages but not (yet) shown as a card
-EXTRA_TOOLBOXES = ["datareconciliation"]
+EXTRA_TOOLBOXES: list[str] = []
 
 
 def text(fragment: str) -> str:
