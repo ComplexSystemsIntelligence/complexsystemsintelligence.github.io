@@ -166,6 +166,40 @@ section.alt{background:var(--wash)}
 .sw li span{color:var(--muted)}
 .more{margin-top:26px}
 
+
+/* compact toolbox grid */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.chip{font:700 14px/1 var(--head);color:var(--blue);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer}
+.chip span{color:var(--muted);font-weight:600;margin-left:4px}
+.chip:hover{border-color:var(--blue)}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}.chip.on span{color:#cfe0ef}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tool{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 22px 20px;display:flex;flex-direction:column;scroll-margin-top:96px;transition:box-shadow .2s ease,border-color .2s ease}
+.tool:hover{border-color:var(--mid);box-shadow:0 14px 34px -24px rgba(27,58,87,.55)}
+.tool:target{border-color:var(--orange);box-shadow:0 0 0 3px rgba(224,123,57,.25)}
+.tool[hidden]{display:none}
+.thead{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:start;margin-bottom:14px}
+.thumb img{width:72px;height:auto;display:block;border-radius:2px;box-shadow:0 8px 18px -8px rgba(20,44,67,.5)}
+.tool .tag{font:700 11px/1.3 var(--head);letter-spacing:1px;text-transform:uppercase;color:var(--orange)}
+.tool h3{font:900 23px/1.1 var(--head);color:var(--blue);margin:6px 0 6px}
+.tool .en{font:400 italic 15px/1.35 var(--serif);color:var(--dark);margin:0}
+.tool .desc{font-size:14.5px;line-height:1.55;color:var(--muted);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tool.open .desc{display:block}
+.tool .more{align-self:flex-start;background:none;border:0;padding:4px 0;margin:2px 0 10px;font:700 13px/1 var(--head);color:var(--mid);cursor:pointer}
+.tool .more:hover{color:var(--blue);text-decoration:underline}
+.tool .au{margin:0 0 4px;font-size:13.5px;color:var(--dark);font-weight:600}
+.tool .tfacts{margin:0 0 12px;font-size:13px;color:var(--muted)}
+.tool .pip{margin:0 0 14px;font:600 13px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.tool .pip code{display:inline-block;max-width:100%;overflow-wrap:anywhere;line-height:1.35;background:var(--wash);border:1px solid var(--line);border-radius:7px;padding:7px 10px}
+.tool .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px}
+.tool .more-links{margin-top:12px;font:700 12.5px/1.6 var(--head);color:var(--line)}
+.tool .more-links a{color:var(--mid);text-decoration:none}
+.tool .more-links a:hover{color:var(--blue);text-decoration:underline}
+.tool .links a{font:700 12.5px/1 var(--head);text-decoration:none;padding:8px 10px;border-radius:7px;border:1.5px solid var(--line);color:var(--blue)}
+.tool .links a:hover{border-color:var(--blue);background:var(--wash)}
+.tool .links a.main{background:var(--blue);border-color:var(--blue);color:#fff}
+@media (max-width:1080px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:680px){.tools{grid-template-columns:1fr}}
 /* monographs */
 .mono{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
 .mono li{display:grid;grid-template-columns:62px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
@@ -329,340 +363,208 @@ footer .fine a{color:#DCE7F2}
       <h2 id="sw-title">Tools and datasets to build on</h2>
       <p>Python toolboxes that turn our methods into working code. Each comes with documentation, runnable gallery examples and an open-access companion book (CC BY 4.0) that explains the methods and computes every figure with the package. Datasets, research code and the MATLAB predecessors follow below.</p>
     </div>
-    <article class="book wide" id="fuzzyclust">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/fuzzyclust/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/fuzzyclust.webp" type="image/webp"><img src="assets/covers/fuzzyclust.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>fuzzyclust</h3>
-        <p class="en">Fuzzy Clustering and Data Analysis in Python</p>
+    <div class="chips" role="group" aria-label="Filter toolboxes">
+      <button type="button" class="chip on" data-g="all" aria-pressed="true">All 16</button>
+      <button type="button" class="chip" data-g="cluster" aria-pressed="false">Clustering &amp; visual analytics <span>5</span></button>
+      <button type="button" class="chip" data-g="series" aria-pressed="false">Time series &amp; networks <span>4</span></button>
+      <button type="button" class="chip" data-g="model" aria-pressed="false">Modelling, ranking &amp; optimisation <span>4</span></button>
+      <button type="button" class="chip" data-g="monitor" aria-pressed="false">Monitoring, alarms &amp; reliability <span>3</span></button>
+    </div>
+    <div class="tools">
+      <article class="tool" id="fuzzyclust" data-group="cluster">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/fuzzyclust/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/fuzzyclust.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/fuzzyclust.jpg" width="72"/></picture></a>
+          <div><div class="tag">Clustering &amp; visual analytics</div><h3>fuzzyclust</h3><p class="en">Fuzzy Clustering and Data Analysis in Python</p></div>
+        </div>
         <p class="desc">A scikit-learn compatible toolbox for fuzzy clustering and the methods built on it: fuzzy c-means, Gustafson–Kessel and Gath–Geva clustering, cluster validity, fuzzy Sammon mapping, robust and kernel variants, graph-based clustering, Takagi–Sugeno model identification, time-series segmentation, and relational, incomplete, very large and image data. It succeeds the group's Fuzzy Clustering and Data Analysis Toolbox for MATLAB; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">384-page book · 61 examples · v1.0</p>
         <p class="pip"><code>pip install fuzzyclust</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>19 sub-packages</li><li>61 gallery examples</li><li>384-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/fuzzyclust/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/fuzzyclust/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/fuzzyclust/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/fuzzyclust/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/fuzzyclust" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24543754" target="_blank" rel="noopener">DOI</a>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/fuzzyclust/">Docs</a><a href="https://complexsystemsintelligence.github.io/fuzzyclust/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/fuzzyclust/fuzzyclust-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/fuzzyclust/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/fuzzyclust/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/fuzzyclust" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24543754" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="graphclust" data-group="cluster">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/graphclust/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/graphclust.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/graphclust.jpg" width="72"/></picture></a>
+          <div><div class="tag">Clustering &amp; visual analytics</div><h3>graphclust</h3><p class="en">Graph-Based Clustering and Data Visualization in Python</p></div>
         </div>
-      </div>
-    </article>
-    <article class="book wide" id="nocad">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/nocad/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/nocad.webp" type="image/webp"><img src="assets/covers/nocad.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>nocad</h3>
-        <p class="en">Network-Based Controllability and Observability Analysis in Python</p>
-        <p class="desc">Structural controllability and observability of networked dynamical systems, built on NetworkX: maximum-matching design of driver and sensor nodes, node roles and robustness, connection types, measures based on relative degree, and placement of additional inputs and outputs. Visualisations show why a configuration works – strongly connected component hierarchies, control cacti, structure matrices and depth maps – and networks move in and out of GraphML, GEXF, Cytoscape, DOT, Excel and MATLAB files with their node roles attached. It succeeds the group's NOCAD toolbox for MATLAB; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install nocad</code></p>
-        <ul class="meta"><li>Version 1.0.1</li><li>12 file formats</li><li>29 gallery examples</li><li>136-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/nocad/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/nocad/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/nocad/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/nocad/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/nocad" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24646320" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="graphclust">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/graphclust/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/graphclust.webp" type="image/webp"><img src="assets/covers/graphclust.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>graphclust</h3>
-        <p class="en">Graph-Based Clustering and Data Visualization in Python</p>
         <p class="desc">A scikit-learn compatible toolbox that builds graphs from data and uses them for clustering and for low-dimensional maps: topology representing networks learned by neural gas and growing neural gas, minimum spanning trees and proximity graphs, Zahn's MST clustering and the hybrid MST–Gath–Geva algorithm, Jarvis–Patrick and fuzzy neighbourhood similarity clustering, and topology-preserving maps such as Isotop, curvilinear distance analysis and TRNMap. Methods published since 2013 – HDBSCAN*, density peaks, self-tuning spectral clustering, Louvain and Leiden communities, DBCV and iVAT, UMAP and diffusion maps, co-ranking quality curves – sit alongside them. It succeeds the MATLAB toolbox of the group's 2013 SpringerBrief; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">110-page book · 29 examples · v1.0</p>
         <p class="pip"><code>pip install graphclust</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>32 estimators</li><li>29 gallery examples</li><li>110-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/graphclust/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/graphclust/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/graphclust/graphclust-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/graphclust/graphclust-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/graphclust/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/graphclust/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/graphclust" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24638874" target="_blank" rel="noopener">DOI</a>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/graphclust/">Docs</a><a href="https://complexsystemsintelligence.github.io/graphclust/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/graphclust/graphclust-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/graphclust/graphclust-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/graphclust/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/graphclust/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/graphclust" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24638874" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="hatvis" data-group="cluster">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/hatvis/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/hatvis.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/hatvis.jpg" width="72"/></picture></a>
+          <div><div class="tag">Clustering &amp; visual analytics</div><h3>hatvis</h3><p class="en">Hypergraph Analysis and Visualization in Python</p></div>
         </div>
-      </div>
-    </article>
-    <article class="book wide" id="hatvis">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/hatvis/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/hatvis.webp" type="image/webp"><img src="assets/covers/hatvis.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>hatvis</h3>
-        <p class="en">Hypergraph Analysis and Visualization in Python</p>
         <p class="desc">Analysis and visualisation of hypergraphs, the model of interactions that join more than two entities at once: weighted, fuzzy, directed and temporal hypergraphs, expansions, line graphs and Laplacians; seriated incidence matrices, set views, similarity-based, force-directed and membership-aware layouts with an interactive viewer; s-walk and eigenvector centralities, hyper-cores, hypergraph modularity and partitioning; frequent itemsets and validated hyperedges, h-motifs and null models; covering, acyclicity and hyperpath problems, quality function deployment, dynamics and learning. Hypergraphs move to and from HyperNetX, XGI and Hypergraphx through the Hypergraph Interchange Format. It succeeds the group's HAT-VIS and HyperGodot tools; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">188-page book · 39 examples · v1.0</p>
         <p class="pip"><code>pip install hatvis</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>22 modules</li><li>39 gallery examples</li><li>188-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/hatvis/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/hatvis/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/hatvis/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/hatvis/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/hatvis" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24639206" target="_blank" rel="noopener">DOI</a>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/hatvis/">Docs</a><a href="https://complexsystemsintelligence.github.io/hatvis/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/hatvis/hatvis-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/hatvis/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/hatvis/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/hatvis" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24639206" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="spmviz" data-group="cluster">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/spmviz/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/spmviz.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/spmviz.jpg" width="72"/></picture></a>
+          <div><div class="tag">Clustering &amp; visual analytics</div><h3>spmviz</h3><p class="en">Mining and Visualizing Frequent Sequences in Python</p></div>
         </div>
-      </div>
-    </article>
-    <article class="book wide" id="spmviz">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/spmviz/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/spmviz.webp" type="image/webp"><img src="assets/covers/spmviz.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>spmviz</h3>
-        <p class="en">Mining and Visualizing Frequent Sequences in Python</p>
         <p class="desc">Sequential pattern mining and the visual analysis of event logs – clicks, alarms, operator actions, daily activities: PrefixSpan, SPAM, CM-SPAM, SPADE and GSP with gap, span and time constraints, closed and maximal patterns, rules and episodes, with adapters to SPMF and other miners. At its centre is the group's network-based visualisation of frequent sequences – the weighted extension network and the confidence- and transaction-based maps – surrounded by nearly forty further views: trees, sunbursts and LifeFlow, Sankey diagrams and higher-order networks, matrices, landscapes, lattices, index plots, dotted charts and sequence logos. Results move to pandas, NetworkX, Gephi and Cytoscape; every method is explained in the companion book and demonstrated by runnable examples on the click-stream and industrial alarm logs of the original paper and on standard benchmark databases.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">138-page book · 36 examples · v1.0.1</p>
         <p class="pip"><code>pip install spmviz</code></p>
-        <ul class="meta"><li>Version 1.0.1</li><li>5 mining algorithms</li><li>36 gallery examples</li><li>138-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/spmviz/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/spmviz/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/spmviz/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/spmviz/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/spmviz" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24646313" target="_blank" rel="noopener">DOI</a>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/spmviz/">Docs</a><a href="https://complexsystemsintelligence.github.io/spmviz/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/spmviz/spmviz-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/spmviz/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/spmviz/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/spmviz" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24646313" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="cocross" data-group="cluster">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/cocross/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/cocross.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/cocross.jpg" width="72"/></picture></a>
+          <div><div class="tag">Clustering &amp; visual analytics</div><h3>cocross</h3><p class="en">Seeing Structure in Linked Tables: Co-Ordering Many Matrices by Crossing Minimisation</p></div>
         </div>
-      </div>
-    </article>
-    <article class="book wide" id="visibgraph">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/visibgraph/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/visibgraph.webp" type="image/webp"><img src="assets/covers/visibgraph.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>visibgraph</h3>
-        <p class="en">Visibility Graphs of Time Series in Python</p>
-        <p class="desc">Time series as networks: every observation is a node, and two observations are linked when the straight line between them clears everything in between. The toolbox builds the whole visibility graph family – natural, horizontal, directed and weighted, limited penetrable, parametric, dual-perspective, sliding-window, online, multiplex and image graphs – and compares them with exact reference results; it measures degrees, motifs, time irreversibility and network features with surrogate tests, labels the graphs with the zones of statistical process control following the group's six-sigma approach (<em>Scientific Reports</em>, 2026), segments series through them with an exact contiguous-modularity method, and draws them as sight lines, arc diagrams, visibility matrices, zone ladders and scalograms. Graphs move to NetworkX, igraph, pandas and scikit-learn; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install visibgraph</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>15 modules</li><li>41 gallery examples</li><li>108-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/visibgraph/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/visibgraph/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/visibgraph/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/visibgraph" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24645791" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="eqdisco">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/eqdisco/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/eqdisco.webp" type="image/webp"><img src="assets/covers/eqdisco.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>eqdisco</h3>
-        <p class="en">Discovering Equations from Data with Python</p>
-        <p class="desc">Symbolic regression and genetic programming for finding equations that explain data. The toolbox is the Python successor of the group's GP-OLS method (<em>Industrial &amp; Engineering Chemistry Research</em>, 2005), in which genetic programming proposes linear-in-parameters models and orthogonal least squares prunes their terms. Around it stand the main families of equation discovery – tree-based genetic programming with multi-objective selection and constant optimisation, multi-gene GP, sparse regression with SINDy and FFX, exhaustive and Bayesian search, grammar-guided and language-model-guided search – together with NARX and differential-equation identification, critical-equation classifiers and goal-oriented projections. Physical units and shape constraints bring in domain knowledge; simplification, validation, uncertainty and sensitivity analysis explain the results; export to C, MATLAB, Julia, Excel and PMML, a model registry and drift monitoring carry them into practice. Every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install eqdisco</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>16 estimators</li><li>41 gallery examples</li><li>152-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/eqdisco/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/eqdisco/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/eqdisco/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/eqdisco" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24646547" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="pysoftsensor">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/pysoftsensor/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/pysoftsensor.webp" type="image/webp"><img src="assets/covers/pysoftsensor.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>pysoftsensor</h3>
-        <p class="en">Soft Sensor Development and Operation in Python</p>
-        <p class="desc">A soft sensor estimates what is measured rarely, late or not at all – a product composition, a melt index, a catalyst activity, the energy a well-run furnace should need – from routine process data, and it has to stay right for years. pysoftsensor covers this lifecycle in scikit-learn-compatible components: alignment of delayed laboratory results, input selection and sensor placement, PLS, locally weighted, just-in-time, hybrid and additive models, recursive least squares and Kalman filters with physical constraints, data reconciliation and data fusion, forward-chaining validation with conformal intervals, deployment on edge devices, applicability-domain and control-chart monitoring, the continuous validation of laboratory, online analyser and soft sensor against each other with a modified Harris index, adaptation, soft sensor cards and a model registry. It collects two decades of the group's soft sensor research – from semi-mechanistic melt index estimation and constrained input estimation to the edge–cloud framework of Pál Péter Hanzelik – with seven simulators that return the truth -- among them a retrofitted CNC machine whose rare states are learned with Borderline-SMOTE -- and a companion book, <em>Soft Sensors in Python</em>, in which every figure comes from a runnable example.</p>
-        <p class="pip"><code>pip install git+https://github.com/ComplexSystemsIntelligence/pysoftsensor</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>7 simulated cases</li><li>22-chapter book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/pysoftsensor/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/pysoftsensor/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/pysoftsensor/pysoftsensor-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/pysoftsensor/pysoftsensor-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/pysoftsensor/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/pysoftsensor" target="_blank" rel="noopener">Source</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="mvtsa">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/mvtsa/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/mvtsa.webp" type="image/webp"><img src="assets/covers/mvtsa.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>mvtsa</h3>
-        <p class="en">Segmentation, Warping and Clustering of Multivariate Time Series in Python</p>
-        <p class="desc">Process data rarely come as isolated points: they are long multivariate records whose operating regimes, correlation structures and dynamics change over time. The toolbox cuts such records into homogeneous segments – with the group's PCA, dynamic PCA, recursive PCA, Fisher-information and fuzzy Gath–Geva methods next to cost-based search (bottom-up merge trees, optimal partitioning, PELT), Bayesian online, hidden Markov, self-supervised and consensus segmenters – and compares series with elastic measures: the dynamic time warping family, correlation-based and segment-level warping with dynamic PCA (Bankó &amp; Abonyi, <em>Expert Systems with Applications</em>, 2012), PLA-based distances, soft-DTW, edit distances and episode alignment. Clustering, representations, evaluation and validation, visualization and MLOps tools (pipelines, registry, drift monitoring, model cards) complete it; every method is explained in the companion book and demonstrated by runnable examples.</p>
-        <p class="pip"><code>pip install mvtsa</code></p>
-        <ul class="meta"><li>Version 1.0.1</li><li>8 subpackages</li><li>48 gallery examples</li><li>156-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/mvtsa/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/mvtsa/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/mvtsa/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/mvtsa/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/mvtsa" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24646850" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="gkgnet">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/gkgnet/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/gkgnet.webp" type="image/webp"><img src="assets/covers/gkgnet.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>gkgnet</h3>
-        <p class="en">Networks of News Attention in Python: Monitoring the Sustainable Development Goals with the GDELT Global Knowledge Graph</p>
-        <p class="desc">The world's online news, tagged every fifteen minutes by the GDELT Global Knowledge Graph, shows which sustainability problems receive attention, where, and together with which other problems. The toolbox scans the public table on Google BigQuery once, at no cost within the free tier, keeps a compact table of the articles that touch a lens – the expert mapping of World Bank topics to the 17 SDGs is bundled – and turns it into goal interlinkages, attention time series, multilayer country comparisons and hypergraphs of goal combinations. It separates the goal links that the mapping itself creates from those supported by content, detects anomalies and lead–lag relations in attention, extracts closed goal combinations and topic backbones, and every BigQuery computation has a pandas twin verified against it on real data; the companion book explains each method and reproduces the published 2021 analyses. The bundled data cover 79.9 million SDG-coded articles from November 2025 to November 2026, with a case study of the water–energy–food–climate nexus in Hungary, the V4, the EU and the world.</p>
-        <p class="pip"><code>pip install gkgnet</code></p>
-        <ul class="meta"><li>Version 1.1</li><li>79.9 M articles bundled</li><li>24 gallery examples</li><li>5 interactive views</li><li>104-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/gkgnet/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/gkgnet/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/gkgnet/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://complexsystemsintelligence.github.io/gkgnet/interactive/index.html" target="_blank" rel="noopener">Interactive</a>
-          <a href="https://pypi.org/project/gkgnet/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/gkgnet" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24648014" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="easyiec">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/easyiec/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/easyiec.webp" type="image/webp"><img src="assets/covers/easyiec.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>easyiec</h3>
-        <p class="en">Interactive Evolutionary Computation in Python: Human, Simulated and AI Evaluators</p>
-        <p class="desc">Some things are judged rather than computed: a controller response, a fermentation profile, a photo grading, a fractal, a melody. In interactive evolutionary computation the fitness function is replaced by an evaluator who looks at the candidates and chooses. The Python successor of the group's EASY-IEC toolbox (Madár, Abonyi &amp; Szeifert, <em>Computers &amp; Chemical Engineering</em>, 2005) runs fifteen interactive strategies – the self-adaptive EASY-IEC evolution strategy, interactive GA, CMA-ES, particle swarm, pairwise differential evolution, MAP-Elites, reference-point NSGA-II and preferential Bayesian optimization among them – through seven feedback protocols, with people, simulated users or vision–language judges (Claude, OpenAI-compatible, Gemini, local models) as evaluators. Hybrid evaluation hands uncertain queries to a person under a calibrated risk bound, and psychometric audits, swap tests and agreement statistics validate an AI judge before it replaces anyone; the companion book reports a measured validation study of two Claude models.</p>
-        <p class="pip"><code>pip install easyiec</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>15 strategies</li><li>38 gallery examples</li><li>116-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/easyiec/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/easyiec/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/easyiec/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/easyiec/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/easyiec" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24648439" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="srdkit">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/srdkit/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/srdkit.webp" type="image/webp"><img src="assets/covers/srdkit.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>srdkit</h3>
-        <p class="en">Sum of Ranking Differences in Python</p>
-        <p class="desc">Which of the compared methods, models, laboratories or experts ranks the objects most like a reference, and is the agreement better than chance? The sum of ranking differences of Héberger (<em>TrAC</em>, 2010) answers both: the solutions and a gold standard – or a consensus fused from the data – are ranked, the absolute rank differences are summed, and a randomization test and cross-validation validate the result, with no weights at all. The package implements the whole SRD family with the exact null distribution for any number of objects and any ties, cross-validation tests and SRD-ANOVA, rank distances, weighted and soft SRD, the value-based DnE and DnM, utility-based SRD, the Promethee link, NMF-based many-objective ranking and SRD-ordered parallel coordinates, together with weights taken from the data and Héberger's statistically tested consensus of seven complementary methods as a standard for multicriteria decision making. New tools segment ranking sequences, map the solutions in the plane and diagnose the stability of a conclusion.</p>
-        <p class="pip"><code>pip install srdkit</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>K. Héberger, Á. Ipkovich, J. Abonyi</li><li>28 gallery examples</li><li>112-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/srdkit/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/srdkit/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/srdkit/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/srdkit/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/srdkit" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24650551" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="survml">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/survml/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/survml.webp" type="image/webp"><img src="assets/covers/survml.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>survml</h3>
-        <p class="en">Integrated Survival Analysis and Machine Learning in Python</p>
-        <p class="desc">Survival analysis says how long it takes until an event – a failure, a dropout, a relapse, the end of a machine setup; integrated with machine learning it also says which groups behave differently, which combinations of earlier events trigger the outcome, which pathway leads where and how fast, and what makes a process step long. The package implements the integrated algorithms of the doctoral thesis of Róbert Csalódi: mixtures of local Weibull models with Gaussian and categorical operating regions, fitted by EM with censoring and read as Takagi–Sugeno fuzzy rules; frequent itemsets of triggering events linked to competing outcomes through cumulative incidence functions; frequent sequences and sequential rules with time-dependent confidences, now with a censoring-aware Aalen–Johansen estimator; and Cox-based root causes of long durations. Recent methods without a Python implementation complete it – Fine–Gray regression, pseudo-observations, restricted mean survival time, mixture cure models, survival stacking and conformal lower prediction bounds – all demonstrated on public clinical, educational and industrial data.</p>
-        <p class="pip"><code>pip install survml</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>R. Csalódi, J. Abonyi</li><li>14 gallery examples</li><li>92-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/survml/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/survml/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/survml/survml-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/survml/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/survml/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/survml" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.24851665" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="alarmkit">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/alarmkit/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/alarmkit.webp" type="image/webp"><img src="assets/covers/alarmkit.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>alarmkit</h3>
-        <p class="en">Data-Driven Alarm Management in Python</p>
-        <p class="desc">An alarm system works when every alarm tells the operator something that needs action; most alarm systems chatter, repeat themselves and flood. alarmkit covers the alarm management lifecycle of ISA-18.2 and EEMUA 191 with data and scikit-learn-compatible models: performance metrics and bad actors, chattering and delay-timers, alarm limits designed by decision trees, correlated alarms, propagation networks and transfer entropy, multi-temporal patterns and suppression rules, the alignment, clustering and early classification of alarm floods, alarm prediction and event trees, fault isolation with an interpretable recurrent network, operator actions and data-driven display design, drift monitoring, an online assistant and evidence-grounded explanations by language models. It collects the group's alarm-management research – the doctoral work of Gyula Dörgő and László Bántay – with a benchmark plant simulator, the original data sets and a companion book in which every figure comes from a runnable example.</p>
-        <p class="pip"><code>pip install alarmkit</code></p>
-        <ul class="meta"><li>Version 1.0.1</li><li>G. Dörgő, L. Bántay, J. Abonyi</li><li>37 gallery examples</li><li>166-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/alarmkit/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/alarmkit/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/alarmkit/alarmkit-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/alarmkit/alarmkit-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/alarmkit/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/alarmkit/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/alarmkit" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.25150501" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="hingekit">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/hingekit/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/hingekit.webp" type="image/webp"><img src="assets/covers/hingekit.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>hingekit</h3>
-        <p class="en">Hinging Hyperplanes in Python</p>
-        <p class="desc">A hinging hyperplane is the maximum or minimum of two planes – the rectified linear unit of neural networks in another notation – and models built from hinges are continuous, piecewise linear and readable region by region. The package follows such a model from identification to use: hinge finding by Breiman's algorithm, damped Newton steps, fuzzy clustering with a crossing constraint and certified global optima by mixed-integer programming; hinge trees with pruning and information criteria; sums of hinges, convex and difference-of-convex models, adaptive hinges, EHH networks, PARC and boosting; classification; prior knowledge as monotonicity, gain and coefficient constraints; exact analysis of the linear regions, extrema and Lipschitz bounds; reading the model as a fuzzy rule base; NARX, Hammerstein and Wiener models with predictive control on the local linear models; conformal intervals by region; and deployment through JSON, ONNX and mixed-integer export, drift monitoring and recursive updating. It builds on the doctoral work of Tamás Kenesei, and its companion book closes every chapter with a worked example that is linked to the gallery and the API reference.</p>
-        <p class="pip"><code>pip install hingekit</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>T. Kenesei, J. Abonyi</li><li>25 gallery examples</li><li>194-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/hingekit/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/hingekit/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/hingekit/hingekit-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/hingekit/hingekit-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/hingekit/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/hingekit/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/hingekit" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.25146452" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </div>
-    </article>
-    <article class="book wide" id="cocross">
-      <a class="cover" href="https://complexsystemsintelligence.github.io/cocross/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/cocross.webp" type="image/webp"><img src="assets/covers/cocross.jpg" alt="" width="220" height="311"></picture></a>
-      <div class="body">
-        <div class="tag">Python toolbox · Open book</div>
-        <h3>cocross</h3>
-        <p class="en">Seeing Structure in Linked Tables: Co-Ordering Many Matrices by Crossing Minimisation</p>
         <p class="desc">Real data rarely come as one table: machines, parts, tools and operators, requirements, components and tests, criteria, alternatives and stakeholders form many tables that share their rows and columns. cocross gives every entity set one order, so that every table shows its blocks with as few crossing links as possible – for stars, chains, cycles, design structure matrices, knowledge graphs read from RDF and any multipartite schema. It generalises the co-crossing minimisation of Pigler, Fogarassy-Vathy and Abonyi with weighted, signed, partly observed and context tables, element weights, anchors and time, adds fifteen methods for ordering a single table, a cell-preserving variant that keeps modules whole, the cutting of orders into cells with weighted and unweighted measures, rank aggregation, decision methods read as conflicts (AHP, ANP, DEMATEL, PROMETHEE, TOPSIS, QFD), anomaly scores and a catalogue of views from two-layer drawings with marked crossings to block matrices and interactive pages. The companion book in four parts and fifteen chapters computes every figure and number with the package.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="au">J. Abonyi</p><p class="tfacts">690-page book · 39 examples · v1.0</p>
         <p class="pip"><code>pip install cocross</code></p>
-        <ul class="meta"><li>Version 1.0</li><li>J. Abonyi</li><li>39 gallery examples</li><li>690-page book (CC BY 4.0)</li><li>MIT licence</li></ul>
-        <div class="links">
-          <a class="main" href="https://complexsystemsintelligence.github.io/cocross/">Documentation</a>
-          <a href="https://complexsystemsintelligence.github.io/cocross/book/">Book online</a>
-          <a href="https://complexsystemsintelligence.github.io/cocross/cocross-book.pdf">Book (PDF)</a>
-          <a href="https://complexsystemsintelligence.github.io/cocross/cocross-book.epub">Book (EPUB)</a>
-          <a href="https://complexsystemsintelligence.github.io/cocross/auto_examples/index.html" target="_blank" rel="noopener">Examples</a>
-          <a href="https://pypi.org/project/cocross/" target="_blank" rel="noopener">PyPI</a>
-          <a href="https://github.com/ComplexSystemsIntelligence/cocross" target="_blank" rel="noopener">Source</a>
-          <a href="https://doi.org/10.5281/zenodo.25237856" target="_blank" rel="noopener">DOI</a>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/cocross/">Docs</a><a href="https://complexsystemsintelligence.github.io/cocross/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/cocross/cocross-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/cocross/cocross-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/cocross/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/cocross/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/cocross" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.25237856" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="mvtsa" data-group="series">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/mvtsa/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/mvtsa.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/mvtsa.jpg" width="72"/></picture></a>
+          <div><div class="tag">Time series &amp; networks</div><h3>mvtsa</h3><p class="en">Segmentation, Warping and Clustering of Multivariate Time Series in Python</p></div>
         </div>
-      </div>
-    </article>
+        <p class="desc">Process data rarely come as isolated points: they are long multivariate records whose operating regimes, correlation structures and dynamics change over time. The toolbox cuts such records into homogeneous segments – with the group's PCA, dynamic PCA, recursive PCA, Fisher-information and fuzzy Gath–Geva methods next to cost-based search (bottom-up merge trees, optimal partitioning, PELT), Bayesian online, hidden Markov, self-supervised and consensus segmenters – and compares series with elastic measures: the dynamic time warping family, correlation-based and segment-level warping with dynamic PCA (Bankó &amp; Abonyi, <em>Expert Systems with Applications</em>, 2012), PLA-based distances, soft-DTW, edit distances and episode alignment. Clustering, representations, evaluation and validation, visualization and MLOps tools (pipelines, registry, drift monitoring, model cards) complete it; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">156-page book · 48 examples · v1.0.1</p>
+        <p class="pip"><code>pip install mvtsa</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/mvtsa/">Docs</a><a href="https://complexsystemsintelligence.github.io/mvtsa/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/mvtsa/mvtsa-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/mvtsa/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/mvtsa/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/mvtsa" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24646850" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="visibgraph" data-group="series">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/visibgraph/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/visibgraph.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/visibgraph.jpg" width="72"/></picture></a>
+          <div><div class="tag">Time series &amp; networks</div><h3>visibgraph</h3><p class="en">Visibility Graphs of Time Series in Python</p></div>
+        </div>
+        <p class="desc">Time series as networks: every observation is a node, and two observations are linked when the straight line between them clears everything in between. The toolbox builds the whole visibility graph family – natural, horizontal, directed and weighted, limited penetrable, parametric, dual-perspective, sliding-window, online, multiplex and image graphs – and compares them with exact reference results; it measures degrees, motifs, time irreversibility and network features with surrogate tests, labels the graphs with the zones of statistical process control following the group's six-sigma approach (<em>Scientific Reports</em>, 2026), segments series through them with an exact contiguous-modularity method, and draws them as sight lines, arc diagrams, visibility matrices, zone ladders and scalograms. Graphs move to NetworkX, igraph, pandas and scikit-learn; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">108-page book · 41 examples · v1.0</p>
+        <p class="pip"><code>pip install visibgraph</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/visibgraph/">Docs</a><a href="https://complexsystemsintelligence.github.io/visibgraph/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/visibgraph/visibgraph-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/visibgraph/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/visibgraph/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/visibgraph" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24645791" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="nocad" data-group="series">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/nocad/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/nocad.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/nocad.jpg" width="72"/></picture></a>
+          <div><div class="tag">Time series &amp; networks</div><h3>nocad</h3><p class="en">Network-Based Controllability and Observability Analysis in Python</p></div>
+        </div>
+        <p class="desc">Structural controllability and observability of networked dynamical systems, built on NetworkX: maximum-matching design of driver and sensor nodes, node roles and robustness, connection types, measures based on relative degree, and placement of additional inputs and outputs. Visualisations show why a configuration works – strongly connected component hierarchies, control cacti, structure matrices and depth maps – and networks move in and out of GraphML, GEXF, Cytoscape, DOT, Excel and MATLAB files with their node roles attached. It succeeds the group's NOCAD toolbox for MATLAB; every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">136-page book · 29 examples · v1.0.1</p>
+        <p class="pip"><code>pip install nocad</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/nocad/">Docs</a><a href="https://complexsystemsintelligence.github.io/nocad/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/nocad/nocad-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/nocad/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/nocad/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/nocad" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24646320" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="gkgnet" data-group="series">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/gkgnet/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/gkgnet.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/gkgnet.jpg" width="72"/></picture></a>
+          <div><div class="tag">Time series &amp; networks</div><h3>gkgnet</h3><p class="en">Networks of News Attention in Python: Monitoring the Sustainable Development Goals with the GDELT Global Knowledge Graph</p></div>
+        </div>
+        <p class="desc">The world's online news, tagged every fifteen minutes by the GDELT Global Knowledge Graph, shows which sustainability problems receive attention, where, and together with which other problems. The toolbox scans the public table on Google BigQuery once, at no cost within the free tier, keeps a compact table of the articles that touch a lens – the expert mapping of World Bank topics to the 17 SDGs is bundled – and turns it into goal interlinkages, attention time series, multilayer country comparisons and hypergraphs of goal combinations. It separates the goal links that the mapping itself creates from those supported by content, detects anomalies and lead–lag relations in attention, extracts closed goal combinations and topic backbones, and every BigQuery computation has a pandas twin verified against it on real data; the companion book explains each method and reproduces the published 2021 analyses. The bundled data cover 79.9 million SDG-coded articles from November 2025 to November 2026, with a case study of the water–energy–food–climate nexus in Hungary, the V4, the EU and the world.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">104-page book · 24 examples · v1.1</p>
+        <p class="pip"><code>pip install gkgnet</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/gkgnet/">Docs</a><a href="https://complexsystemsintelligence.github.io/gkgnet/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/gkgnet/gkgnet-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/gkgnet/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/gkgnet/interactive/index.html" rel="noopener" target="_blank">Interactive</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/gkgnet/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/gkgnet" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24648014" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="eqdisco" data-group="model">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/eqdisco/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/eqdisco.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/eqdisco.jpg" width="72"/></picture></a>
+          <div><div class="tag">Modelling, ranking &amp; optimisation</div><h3>eqdisco</h3><p class="en">Discovering Equations from Data with Python</p></div>
+        </div>
+        <p class="desc">Symbolic regression and genetic programming for finding equations that explain data. The toolbox is the Python successor of the group's GP-OLS method (<em>Industrial &amp; Engineering Chemistry Research</em>, 2005), in which genetic programming proposes linear-in-parameters models and orthogonal least squares prunes their terms. Around it stand the main families of equation discovery – tree-based genetic programming with multi-objective selection and constant optimisation, multi-gene GP, sparse regression with SINDy and FFX, exhaustive and Bayesian search, grammar-guided and language-model-guided search – together with NARX and differential-equation identification, critical-equation classifiers and goal-oriented projections. Physical units and shape constraints bring in domain knowledge; simplification, validation, uncertainty and sensitivity analysis explain the results; export to C, MATLAB, Julia, Excel and PMML, a model registry and drift monitoring carry them into practice. Every method is explained in the companion book and demonstrated by runnable examples.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">152-page book · 41 examples · v1.0</p>
+        <p class="pip"><code>pip install eqdisco</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/eqdisco/">Docs</a><a href="https://complexsystemsintelligence.github.io/eqdisco/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/eqdisco/eqdisco-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/eqdisco/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/eqdisco/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/eqdisco" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24646547" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="hingekit" data-group="model">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/hingekit/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/hingekit.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/hingekit.jpg" width="72"/></picture></a>
+          <div><div class="tag">Modelling, ranking &amp; optimisation</div><h3>hingekit</h3><p class="en">Hinging Hyperplanes in Python</p></div>
+        </div>
+        <p class="desc">A hinging hyperplane is the maximum or minimum of two planes – the rectified linear unit of neural networks in another notation – and models built from hinges are continuous, piecewise linear and readable region by region. The package follows such a model from identification to use: hinge finding by Breiman's algorithm, damped Newton steps, fuzzy clustering with a crossing constraint and certified global optima by mixed-integer programming; hinge trees with pruning and information criteria; sums of hinges, convex and difference-of-convex models, adaptive hinges, EHH networks, PARC and boosting; classification; prior knowledge as monotonicity, gain and coefficient constraints; exact analysis of the linear regions, extrema and Lipschitz bounds; reading the model as a fuzzy rule base; NARX, Hammerstein and Wiener models with predictive control on the local linear models; conformal intervals by region; and deployment through JSON, ONNX and mixed-integer export, drift monitoring and recursive updating. It builds on the doctoral work of Tamás Kenesei, and its companion book closes every chapter with a worked example that is linked to the gallery and the API reference.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="au">T. Kenesei, J. Abonyi</p><p class="tfacts">194-page book · 25 examples · v1.0</p>
+        <p class="pip"><code>pip install hingekit</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/hingekit/">Docs</a><a href="https://complexsystemsintelligence.github.io/hingekit/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/hingekit/hingekit-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/hingekit/hingekit-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/hingekit/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/hingekit/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/hingekit" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.25146452" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="easyiec" data-group="model">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/easyiec/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/easyiec.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/easyiec.jpg" width="72"/></picture></a>
+          <div><div class="tag">Modelling, ranking &amp; optimisation</div><h3>easyiec</h3><p class="en">Interactive Evolutionary Computation in Python: Human, Simulated and AI Evaluators</p></div>
+        </div>
+        <p class="desc">Some things are judged rather than computed: a controller response, a fermentation profile, a photo grading, a fractal, a melody. In interactive evolutionary computation the fitness function is replaced by an evaluator who looks at the candidates and chooses. The Python successor of the group's EASY-IEC toolbox (Madár, Abonyi &amp; Szeifert, <em>Computers &amp; Chemical Engineering</em>, 2005) runs fifteen interactive strategies – the self-adaptive EASY-IEC evolution strategy, interactive GA, CMA-ES, particle swarm, pairwise differential evolution, MAP-Elites, reference-point NSGA-II and preferential Bayesian optimization among them – through seven feedback protocols, with people, simulated users or vision–language judges (Claude, OpenAI-compatible, Gemini, local models) as evaluators. Hybrid evaluation hands uncertain queries to a person under a calibrated risk bound, and psychometric audits, swap tests and agreement statistics validate an AI judge before it replaces anyone; the companion book reports a measured validation study of two Claude models.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">116-page book · 38 examples · v1.0</p>
+        <p class="pip"><code>pip install easyiec</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/easyiec/">Docs</a><a href="https://complexsystemsintelligence.github.io/easyiec/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/easyiec/easyiec-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/easyiec/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/easyiec/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/easyiec" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24648439" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="srdkit" data-group="model">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/srdkit/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/srdkit.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/srdkit.jpg" width="72"/></picture></a>
+          <div><div class="tag">Modelling, ranking &amp; optimisation</div><h3>srdkit</h3><p class="en">Sum of Ranking Differences in Python</p></div>
+        </div>
+        <p class="desc">Which of the compared methods, models, laboratories or experts ranks the objects most like a reference, and is the agreement better than chance? The sum of ranking differences of Héberger (<em>TrAC</em>, 2010) answers both: the solutions and a gold standard – or a consensus fused from the data – are ranked, the absolute rank differences are summed, and a randomization test and cross-validation validate the result, with no weights at all. The package implements the whole SRD family with the exact null distribution for any number of objects and any ties, cross-validation tests and SRD-ANOVA, rank distances, weighted and soft SRD, the value-based DnE and DnM, utility-based SRD, the Promethee link, NMF-based many-objective ranking and SRD-ordered parallel coordinates, together with weights taken from the data and Héberger's statistically tested consensus of seven complementary methods as a standard for multicriteria decision making. New tools segment ranking sequences, map the solutions in the plane and diagnose the stability of a conclusion.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="au">K. Héberger, Á. Ipkovich, J. Abonyi</p><p class="tfacts">112-page book · 28 examples · v1.0</p>
+        <p class="pip"><code>pip install srdkit</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/srdkit/">Docs</a><a href="https://complexsystemsintelligence.github.io/srdkit/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/srdkit/srdkit-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/srdkit/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/srdkit/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/srdkit" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24650551" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="pysoftsensor" data-group="monitor">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/pysoftsensor/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/pysoftsensor.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/pysoftsensor.jpg" width="72"/></picture></a>
+          <div><div class="tag">Monitoring, alarms &amp; reliability</div><h3>pysoftsensor</h3><p class="en">Soft Sensor Development and Operation in Python</p></div>
+        </div>
+        <p class="desc">A soft sensor estimates what is measured rarely, late or not at all – a product composition, a melt index, a catalyst activity, the energy a well-run furnace should need – from routine process data, and it has to stay right for years. pysoftsensor covers this lifecycle in scikit-learn-compatible components: alignment of delayed laboratory results, input selection and sensor placement, PLS, locally weighted, just-in-time, hybrid and additive models, recursive least squares and Kalman filters with physical constraints, data reconciliation and data fusion, forward-chaining validation with conformal intervals, deployment on edge devices, applicability-domain and control-chart monitoring, the continuous validation of laboratory, online analyser and soft sensor against each other with a modified Harris index, adaptation, soft sensor cards and a model registry. It collects two decades of the group's soft sensor research – from semi-mechanistic melt index estimation and constrained input estimation to the edge–cloud framework of Pál Péter Hanzelik – with seven simulators that return the truth -- among them a retrofitted CNC machine whose rare states are learned with Borderline-SMOTE -- and a companion book, <em>Soft Sensors in Python</em>, in which every figure comes from a runnable example.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="tfacts">22-chapter book · 7 simulated cases · v1.0</p>
+        <p class="pip"><code>pip install git+https://github.com/ComplexSystemsIntelligence/pysoftsensor</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/pysoftsensor/">Docs</a><a href="https://complexsystemsintelligence.github.io/pysoftsensor/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/pysoftsensor/pysoftsensor-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/pysoftsensor/pysoftsensor-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/pysoftsensor/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/pysoftsensor" rel="noopener" target="_blank">Source</a></div>
+      </article>
+      <article class="tool" id="alarmkit" data-group="monitor">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/alarmkit/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/alarmkit.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/alarmkit.jpg" width="72"/></picture></a>
+          <div><div class="tag">Monitoring, alarms &amp; reliability</div><h3>alarmkit</h3><p class="en">Data-Driven Alarm Management in Python</p></div>
+        </div>
+        <p class="desc">An alarm system works when every alarm tells the operator something that needs action; most alarm systems chatter, repeat themselves and flood. alarmkit covers the alarm management lifecycle of ISA-18.2 and EEMUA 191 with data and scikit-learn-compatible models: performance metrics and bad actors, chattering and delay-timers, alarm limits designed by decision trees, correlated alarms, propagation networks and transfer entropy, multi-temporal patterns and suppression rules, the alignment, clustering and early classification of alarm floods, alarm prediction and event trees, fault isolation with an interpretable recurrent network, operator actions and data-driven display design, drift monitoring, an online assistant and evidence-grounded explanations by language models. It collects the group's alarm-management research – the doctoral work of Gyula Dörgő and László Bántay – with a benchmark plant simulator, the original data sets and a companion book in which every figure comes from a runnable example.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="au">G. Dörgő, L. Bántay, J. Abonyi</p><p class="tfacts">166-page book · 37 examples · v1.0.1</p>
+        <p class="pip"><code>pip install alarmkit</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/alarmkit/">Docs</a><a href="https://complexsystemsintelligence.github.io/alarmkit/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/alarmkit/alarmkit-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/alarmkit/alarmkit-book.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/alarmkit/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/alarmkit/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/alarmkit" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.25150501" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+      <article class="tool" id="survml" data-group="monitor">
+        <div class="thead">
+          <a class="thumb" href="https://complexsystemsintelligence.github.io/survml/" tabindex="-1" aria-hidden="true"><picture><source srcset="assets/covers/survml.webp" type="image/webp"/><img alt="" height="102" loading="lazy" src="assets/covers/survml.jpg" width="72"/></picture></a>
+          <div><div class="tag">Monitoring, alarms &amp; reliability</div><h3>survml</h3><p class="en">Integrated Survival Analysis and Machine Learning in Python</p></div>
+        </div>
+        <p class="desc">Survival analysis says how long it takes until an event – a failure, a dropout, a relapse, the end of a machine setup; integrated with machine learning it also says which groups behave differently, which combinations of earlier events trigger the outcome, which pathway leads where and how fast, and what makes a process step long. The package implements the integrated algorithms of the doctoral thesis of Róbert Csalódi: mixtures of local Weibull models with Gaussian and categorical operating regions, fitted by EM with censoring and read as Takagi–Sugeno fuzzy rules; frequent itemsets of triggering events linked to competing outcomes through cumulative incidence functions; frequent sequences and sequential rules with time-dependent confidences, now with a censoring-aware Aalen–Johansen estimator; and Cox-based root causes of long durations. Recent methods without a Python implementation complete it – Fine–Gray regression, pseudo-observations, restricted mean survival time, mixture cure models, survival stacking and conformal lower prediction bounds – all demonstrated on public clinical, educational and industrial data.</p>
+        <button class="more" type="button" aria-expanded="false">More</button>
+        <p class="au">R. Csalódi, J. Abonyi</p><p class="tfacts">92-page book · 14 examples · v1.0</p>
+        <p class="pip"><code>pip install survml</code></p>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/survml/">Docs</a><a href="https://complexsystemsintelligence.github.io/survml/book/">Book</a></div>
+        <div class="more-links"><a href="https://complexsystemsintelligence.github.io/survml/survml-book.pdf">PDF</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/survml/auto_examples/index.html" rel="noopener" target="_blank">Examples</a> <span aria-hidden="true">·</span> <a href="https://pypi.org/project/survml/" rel="noopener" target="_blank">PyPI</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/survml" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24851665" rel="noopener" target="_blank">DOI</a></div>
+      </article>
+    </div>
+    <div class="subhead"><div class="kicker">Data and research code</div><h3>Datasets, research code and earlier toolboxes</h3></div>
     <div class="sw" id="data">
       <article>
         <h3>Research code</h3>
@@ -913,6 +815,20 @@ footer .fine a{color:#DCE7F2}
   }
   build(); requestAnimationFrame(draw);
   var to; window.addEventListener('resize',function(){clearTimeout(to);to=setTimeout(function(){build(); if(still) draw(0);},150);});
+})();
+</script>
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip'), tools=document.querySelectorAll('.tool');
+  chips.forEach(function(c){c.addEventListener('click',function(){var g=c.dataset.g;
+    chips.forEach(function(x){var on=x===c;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
+    tools.forEach(function(t){t.hidden=!(g==='all'||t.dataset.group===g);});});});
+  tools.forEach(function(t){var b=t.querySelector('.more'),d=t.querySelector('.desc');
+    if(d.scrollHeight<=d.clientHeight+2){b.hidden=true;}
+    b.addEventListener('click',function(){var o=t.classList.toggle('open');b.textContent=o?'Less':'More';b.setAttribute('aria-expanded',o);});});
+  function reveal(){var id=location.hash.slice(1),t=id&&document.getElementById(id);
+    if(t&&t.classList.contains('tool')&&t.hidden){chips[0].click();t.scrollIntoView();}}
+  window.addEventListener('hashchange',reveal);reveal();
 })();
 </script>
 </body>
