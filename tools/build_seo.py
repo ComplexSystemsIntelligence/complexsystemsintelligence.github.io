@@ -49,12 +49,13 @@ def cards(page: str, section: str) -> list[dict]:
         url = re.search(r'href="(https://complexsystemsintelligence\.github\.io/[^"]+/)"', a)
         pypi = re.search(r'href="(https://pypi\.org/project/[^"]+/)"', a)
         book = re.search(r'href="(https://complexsystemsintelligence\.github\.io/[^"]+/book/)"', a)
+        video = re.search(r'href="(https://www\.youtube\.com/watch\?v=[^"]+)"', a)
         au = re.search(r'<p class="au">(.*?)</p>', a)
         out.append({
             "id": cid, "name": text(h3.group(1)) if h3 else cid, "title": text(en.group(1)) if en else "",
             "description": text(desc.group(1)) if desc else "", "doi": doi.group(1) if doi else None,
             "url": url.group(1) if url else f"{SITE}{cid}/", "pypi": pypi.group(1) if pypi else None,
-            "book": book.group(1) if book else None, "authors": text(au.group(1)) if au else "J. Abonyi",
+            "book": book.group(1) if book else None, "video": video.group(1) if video else None, "authors": text(au.group(1)) if au else "J. Abonyi",
         })
     return out
 
@@ -96,7 +97,8 @@ def main():
          "Monitoring Research Group, University of Pannonia, Veszprém, Hungary (led by János Abonyi). Every toolbox "
          "is a scikit-learn compatible package with an open-access companion book in which every figure comes from a runnable example.", "",
          f"- Research group: https://www.abonyilab.com/", f"- Lead author: János Abonyi, ORCID {ORCID}",
-         "- Source code: https://github.com/ComplexSystemsIntelligence", "- Licences: code MIT; books CC BY 4.0 unless stated otherwise", "",
+         "- Source code: https://github.com/ComplexSystemsIntelligence",
+         "- Videos: https://www.youtube.com/@abonyilab", "- Licences: code MIT; books CC BY 4.0 unless stated otherwise", "",
          "## Python toolboxes", ""]
     for c in tools:
         extra = []
@@ -105,7 +107,8 @@ def main():
         if c["doi"]:
             extra.append(f"DOI https://doi.org/{c['doi']}")
         L.append(f"- [{c['name']}]({c['url']}llms.txt): {c['title']}. {first_sentence(c['description'])} "
-                 f"Docs {c['url']}" + (f"; book {c['book']}" if c["book"] else "") + (f"; {'; '.join(extra)}" if extra else ""))
+                 f"Docs {c['url']}" + (f"; book {c['book']}" if c["book"] else "")
+                 + (f"; video {c['video']}" if c["video"] else "") + (f"; {'; '.join(extra)}" if extra else ""))
     L += ["", "## Which toolbox for which question", ""]
     for c in tools:
         L.append(f"- {c['title']}: {c['name']} — comparison with related packages at {c['url']}choosing.html")
@@ -118,7 +121,7 @@ def main():
     group = {"@type": "ResearchOrganization", "@id": SITE + "#group",
              "name": "HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab)",
              "alternateName": ["AbonyiLab", "Complex Systems Intelligence"], "url": "https://www.abonyilab.com/",
-             "sameAs": [SITE, "https://github.com/ComplexSystemsIntelligence"],
+             "sameAs": [SITE, "https://github.com/ComplexSystemsIntelligence", "https://www.youtube.com/@abonyilab"],
              "founder": {"@type": "Person", "@id": ORCID, "name": "János Abonyi", "sameAs": [ORCID, "https://www.abonyilab.com/"]},
              "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Pannonia", "url": "https://uni-pannon.hu/",
                                     "address": {"@type": "PostalAddress", "addressLocality": "Veszprém", "addressCountry": "HU"}}}
