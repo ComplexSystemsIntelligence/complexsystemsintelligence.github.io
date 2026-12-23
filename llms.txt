@@ -55,7 +55,7 @@
 ## Open textbooks (Hungarian and English)
 
 - [A Tool for Efficiency – Theory and Practice in Python](https://complexsystemsintelligence.github.io/data-mining/)
-- [AI in Communication: Data Science and Artificial Intelligence as Effective Tools of Communication – Handbook and Practical Guide](https://complexsystemsintelligence.github.io/mi-kommunikacio/)
-- [Systems Engineering: From Idea to Working System along the V-Model](https://complexsystemsintelligence.github.io/rendszermernokseg/) — DOI https://doi.org/10.5281/zenodo.24414135
-- [Safety-Critical Systems: Risk, Reliability and Functional Safety](https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/) — DOI https://doi.org/10.5281/zenodo.24413011
-- [Model-Based Decision Making: Thinking Tools, Multi-Criteria Methods and Interactive Decision Workshops](https://complexsystemsintelligence.github.io/modellalapu-donteshozas/) — DOI https://doi.org/10.5281/zenodo.24646794
+- [AI in Communication – Data Science and Artificial Intelligence as Effective Tools of Communication](https://complexsystemsintelligence.github.io/mi-kommunikacio/en/) (Hungarian edition: MI a kommunikációban, https://complexsystemsintelligence.github.io/mi-kommunikacio/)
+- [Systems Engineering: Concepts and Methods – From Idea to Working System along the V-Model](https://complexsystemsintelligence.github.io/rendszermernokseg/en/) (Hungarian edition: Rendszermérnöki ismeretek és módszerek, https://complexsystemsintelligence.github.io/rendszermernokseg/) — DOI https://doi.org/10.5281/zenodo.24414135
+- [Safety-Critical Systems – Risk, Reliability and Functional Safety, from Hazard Identification to the Safety Case](https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/en/) (Hungarian edition: Biztonságkritikus rendszerek, https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/) — DOI https://doi.org/10.5281/zenodo.24413011
+- [Model-Based Decision Making – Thinking Tools, Multi-Criteria Methods and Interactive Exercises](https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/) (Hungarian edition: Modellalapú döntéshozatal, https://complexsystemsintelligence.github.io/modellalapu-donteshozas/) — DOI https://doi.org/10.5281/zenodo.24646794
