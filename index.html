@@ -148,6 +148,18 @@ section.alt{background:var(--wash)}
 .series b{display:block;font:900 17px/1.25 var(--head);color:var(--blue);margin-bottom:6px}
 .series span{font-size:14.5px;color:var(--muted);line-height:1.5;display:block}
 
+.bookvids{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:34px;scroll-margin-top:96px}
+.bookvids article{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;padding:0 0 22px}
+.bookvids iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:var(--dark)}
+.bookvids h3{font:900 19px/1.25 var(--head);color:var(--blue);margin:18px 22px 6px}
+.bookvids p{font-size:15px;color:var(--muted);line-height:1.55;margin:0 22px 16px}
+.bookvids .links{margin:auto 22px 0;display:flex;flex-wrap:wrap;gap:8px}
+.bookvids .links a{font:700 13.5px/1 var(--head);text-decoration:none;padding:10px 13px;border-radius:8px;border:1.5px solid var(--line);color:var(--blue)}
+.bookvids .links a:hover{border-color:var(--blue);background:var(--wash)}
+.bookvids .links a.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.bookvids .links a.main:hover{background:var(--dark)}
+@media (max-width:760px){.bookvids{grid-template-columns:1fr}}
+
 /* research */
 .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .area{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 26px 24px;position:relative;transition:border-color .2s ease,box-shadow .2s ease}
@@ -648,7 +660,7 @@ footer .fine a{color:#DCE7F2}
     <div class="shead">
       <div class="kicker">Open textbooks</div>
       <h2 id="tb-title">Learn it, try it, run it</h2>
-      <p>The group's teaching builds on the same research and the same tools. These open-access university textbooks are available in English and Hungarian, side by side. Each one is a searchable web book with printable PDF and EPUB editions, practice materials – browser apps or Excel templates – and Google Colab notebooks that run with one click.</p>
+      <p>The group's teaching builds on the same research and the same tools. These open-access university textbooks are available in English and Hungarian, side by side. Each one is a searchable web book with printable PDF and EPUB editions, practice materials – browser apps or Excel templates – and Google Colab notebooks that run with one click. Two of them now have a video for every chapter, in English with English and Hungarian subtitles.</p>
     </div>
 
     <div class="chips" role="group" aria-label="Filter textbooks">
@@ -688,7 +700,7 @@ footer .fine a{color:#DCE7F2}
         <p class="desc">Following the V-model from stakeholders and requirements through architecture, decision making, human-centred design and risk to verification, validation and operation – with three running cases and a practical guide of method sheets.</p>
         <button class="more" type="button" aria-expanded="false">More</button>
         <p class="tfacts">English and Hungarian · Handbook + practical guide · 21 chapters · 55 method sheets · 54 Excel templates · 46 Colab notebooks</p>
-        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/rendszermernokseg/en/">Read online</a><a href="https://complexsystemsintelligence.github.io/rendszermernokseg/en/handbook/systems-engineering.pdf">PDF</a></div>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/rendszermernokseg/en/">Read online</a><a href="https://complexsystemsintelligence.github.io/rendszermernokseg/en/handbook/systems-engineering.pdf">PDF</a><a href="https://www.youtube.com/playlist?list=PLHD35tXFEfA4" target="_blank" rel="noopener" aria-label="Systems Engineering in 5 minutes, video series on YouTube">Videos</a></div>
         <div class="more-links"><a href="https://complexsystemsintelligence.github.io/rendszermernokseg/en/handbook/systems-engineering.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/en/teaching/">Slides &amp; quizzes</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/rendszermernokseg" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24414135" rel="noopener" target="_blank">DOI</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/rendszermernokseg/" lang="hu">Hungarian edition: Rendszermérnöki ismeretek és módszerek</a></div>
       </article>
       <article class="tool" id="biztonsagkritikus-rendszerek" data-group="sys">
@@ -710,8 +722,23 @@ footer .fine a{color:#DCE7F2}
         <p class="desc">From framing the decision and generating alternatives through Pareto analysis, multi-criteria methods (AHP, TOPSIS, PROMETHEE, ELECTRE) and ranking comparison (SRD), elementary operations research (linear programming, the Hungarian method, inventory and queueing models), decision trees, Bayesian updating, Monte Carlo simulation and process capability to state-space dynamics, bifurcation and chaos, networks and cellular automata, game theory, externalities, team decisions and AI-assisted decision making – with seven running cases, 122 opening cards and copy-ready Python demos.</p>
         <button class="more" type="button" aria-expanded="false">More</button>
         <p class="tfacts">English and Hungarian · Textbook + Deciding in Practice · 27 chapters · 28 practice apps · 21 Excel workbooks · 21 Colab notebooks</p>
-        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/">Read online</a><a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/handbook/model-based-decision-making.pdf">PDF</a></div>
+        <div class="links"><a class="main" href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/">Read online</a><a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/handbook/model-based-decision-making.pdf">PDF</a><a href="https://www.youtube.com/playlist?list=PLc4vc7q86pgw" target="_blank" rel="noopener" aria-label="Decision Models in 5 minutes, video series on YouTube">Videos</a></div>
         <div class="more-links"><a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/handbook/model-based-decision-making.epub">EPUB</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/practice/">Deciding in Practice</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/teaching/">Slides &amp; quizzes</a> <span aria-hidden="true">·</span> <a href="https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas" rel="noopener" target="_blank">Source</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.5281/zenodo.24646794" rel="noopener" target="_blank">DOI</a> <span aria-hidden="true">·</span> <a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/" lang="hu">Hungarian edition: Modellalapú döntéshozatal</a></div>
+      </article>
+    </div>
+
+    <div class="bookvids" id="textbook-videos" aria-label="Video series for the textbooks">
+      <article>
+        <iframe src="https://www.youtube-nocookie.com/embed/k9AGbOgobtA?rel=0" title="Why did a Mars probe vanish? Systems Engineering in 3 minutes" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <h3>Systems Engineering in 5 minutes</h3>
+        <p>One short video for each of the 21 chapters. The opening film asks why a Mars probe vanished.</p>
+        <div class="links"><a class="main" href="https://www.youtube.com/playlist?list=PLHD35tXFEfA4" target="_blank" rel="noopener">Watch the series</a><a href="https://complexsystemsintelligence.github.io/rendszermernokseg/en/">Open the book</a></div>
+      </article>
+      <article>
+        <iframe src="https://www.youtube-nocookie.com/embed/kniKGDZ-OqM?rel=0" title="How do you know you decided well? Decision Models in 5 minutes" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <h3>Decision Models in 5 minutes</h3>
+        <p>One short video for each of the 27 chapters. The opening film asks how you know you decided well.</p>
+        <div class="links"><a class="main" href="https://www.youtube.com/playlist?list=PLc4vc7q86pgw" target="_blank" rel="noopener">Watch the series</a><a href="https://complexsystemsintelligence.github.io/modellalapu-donteshozas/en/">Open the book</a></div>
       </article>
     </div>
 
